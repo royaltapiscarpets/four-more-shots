@@ -1,2 +1,96 @@
 // Long-form stories for The Banker (♦♠): window.LONG[key] = [story per spectrum spot], each [{h, p:[paragraphs]}]
 window.LONG = window.LONG || {};
+window.LONG["♦♠"] = [
+[
+{h:"The world",p:[
+"Ahmedabad in the early 1970s was a city of textile mills and crowded markets. Behind the mills and the shops was a huge, mostly invisible workforce of women: vegetable and fruit sellers squatting by the roadside, women carrying heavy loads on their heads in the cloth market, women stitching garments or rolling bidis at home, rag pickers, cart pullers. They worked from dawn to dark. Officially, almost none of them existed. They were not employees, so labour laws did not cover them. They were not businesses, so banks did not lend to them.",
+"When a vegetable seller needed money to buy the day's stock, she borrowed from a moneylender in the morning and paid him back with interest the same evening. The rates, worked out over a year, were astronomical. Many women rented their handcarts or weighing scales by the day, paying for years without ever owning them. Whatever they managed to save often vanished into the hands of husbands or relatives, because a married woman's money was rarely her own."
+]},
+{h:"The players",p:[
+"Ela Bhatt, a young lawyer working for the Textile Labour Association, a union founded in Ahmedabad with Gandhi's support in 1920. Her job took her into the markets, where she met women whose work the union had never counted. The women themselves: vegetable sellers, head-loaders, home-based stitchers, used-garment dealers. And the formal banks, which had been nationalised by the government in 1969 to serve the poor, but which in practice found women like these confusing, unprofitable and slightly embarrassing."
+]},
+{h:"The groundwork",p:[
+"In 1972, with Bhatt's help, the women formed the Self-Employed Women's Association, SEWA, as a union for workers who had no employer. It was a strange idea at the time: how can you be a union without a boss to bargain with? But SEWA bargained with whoever controlled their lives: the police who chased vendors off the streets, the merchants who paid by the piece, the municipal officials who handed out licences.",
+"Money came up again and again. SEWA helped members open accounts at nationalised banks, but the experience was humiliating. Bank staff were rude. Forms required signatures. Women were made to wait for hours, and some found their savings handed over to husbands. Loans were rare and slow. Something had to change."
+]},
+{h:"The move",p:[
+"At a meeting in 1973, a member asked the obvious question: if the banks will not serve us, why not have our own? The idea sounded absurd. Who had ever heard of a bank owned by women who could not read? But the women decided to try. About four thousand of them each contributed ten rupees as share capital, a significant sum for people earning a few rupees a day.",
+"The founding members were not abstract beneficiaries. They were women who had spent years doing arithmetic in their heads at the roadside, keeping track of who owed them, what a kilo of onions cost at dawn and what it would fetch by evening. Running a bank, in their view, was the same thing on a bigger scale. What they lacked was not intelligence but permission.",
+"Then came the paperwork. When SEWA applied to register the bank as a cooperative, officials objected that many of the members could not sign their names; how could illiterate women run a bank? The women's answer, as SEWA tells it, was practical: they might not be able to read, but they could count, and they knew exactly what they were owed. Some members practised writing their signatures. The bank found other ways to recognise its customers, including photographs on their passbooks, so that a woman did not need to write anything to prove who she was.",
+"In May 1974, the Shri Mahila SEWA Sahakari Bank was registered. It was small, run out of a modest office, with staff who went to the markets themselves to collect savings and explain loans."
+]},
+{h:"How it played out",p:[
+"The bank learned as it went. Staff discovered that women often could not come to a branch during working hours, so they sent collectors to the markets and neighbourhoods. They learned that loans worked best when they were tied to something concrete, a cart, a stock of goods, a sewing machine, that would raise the woman's income enough to repay. They started offering insurance and pensions, because one illness or one death could wipe out years of savings. Over time, women began using loans to repair or build houses in their own names, which changed their position at home.",
+"For the first time, many of these women could hold savings in their own name that nobody else could withdraw. They could borrow to buy a cart, a sewing machine or a stock of goods outright, and repay in small instalments. Repayment rates were high, because the loans were designed around how the women actually earned and because borrowers knew each other. Over the decades, the bank grew to serve hundreds of thousands of women, and SEWA grew into one of the largest organisations of informal workers in the world.",
+"SEWA describes its bank as one of the early roots of what came to be called microfinance, which spread across the world in the following decades. Ela Bhatt received major international honours and served in India's Rajya Sabha. Microfinance itself later went through crises in some places, including in Andhra Pradesh in 2010, when aggressive lending by some for-profit lenders left borrowers deeply in debt. The lesson many drew was that the details matter: who owns the lender, and whose interests it serves."
+]},
+{h:"Why it matters",p:[
+"This is the Banker at his best: money as a key to freedom, not a chain. What these women won was not just savings. It was the power to say no: to the moneylender, to the cart owner, sometimes to a husband who wanted their earnings. A small balance in your own name changes what you can refuse.",
+"Look at how they did it. Not by asking the powerful to be kinder, but by pooling ten rupees each until they owned the thing themselves. Not by pretending they could read, but by redesigning the bank around who they were.",
+"It is worth asking, in your own family or business, who controls the money each person earns. Freedom often starts with something as simple as an account in your own name, and someone willing to fight the paperwork to open it."
+]}
+],
+[
+{h:"The world",p:[
+"Europe in 1519 was a patchwork of kingdoms, duchies and free cities, loosely gathered in the middle under the Holy Roman Empire. The emperor was not born but elected, by seven powerful men called prince-electors: three archbishops, the King of Bohemia, and the rulers of the Palatinate, Saxony and Brandenburg. The title brought enormous prestige, and claims to power across Germany, Italy and beyond.",
+"In January 1519, the old emperor, Maximilian, died. The race to replace him began at once. And everyone knew how imperial elections worked: the electors expected to be paid."
+]},
+{h:"The players",p:[
+"Jakob Fugger, of Augsburg, then about sixty, the richest man in Europe. He had built the family business from textiles into silver and copper mining in the Tyrol and Hungary, trade and banking, and had lent heavily to Maximilian, taking mines and revenues as security. Charles, Maximilian's grandson, nineteen years old, already King of Spain and ruler of the Netherlands. Francis I, the glamorous young King of France, who wanted the crown badly. Henry VIII of England, who toyed with standing too. And the seven electors, each with a vote and a price."
+]},
+{h:"The groundwork",p:[
+"Fugger had spent decades tying his fortune to the Habsburg family. Maximilian had borrowed from him again and again, and the Fuggers held the rights to silver and copper mines as guarantees. If a Habsburg became emperor, the loans and the mines were safer. If the French king won, the Fuggers' position could crumble.",
+"Francis, meanwhile, had money and was willing to spend it. His agents approached German bankers, including Fugger, hoping to raise funds and move money into Germany to pay the electors."
+]},
+{h:"The move",p:[
+"Charles himself had little cash. His lands were huge but his treasury was strained, and he relied on others to raise money for him. His agents negotiated constantly with the bankers, and with the electors' agents, over who would be paid how much, when, and with what guarantees. The election was, in effect, a giant auction conducted through letters, couriers and bills of exchange across Europe.",
+"Fugger said no to France. More than that, he made it hard for anyone to move money for Francis. He organised a group of German and Italian bankers behind Charles, putting up most of the money himself, with the Welser family of Augsburg and several Italian banking houses adding the rest. According to historians, the total cost of the election came to roughly 850,000 florins, a staggering amount, and the Fuggers supplied well over half.",
+"The money did not go to campaign posters. It went to the electors and their advisers, as payments, pensions and promises, and as guarantees that they would be paid. Fugger was careful: the bills of exchange, the promissory notes that the electors would cash, were payable only if Charles won. The electors knew that a vote for Francis might never be paid at all.",
+"On 28 June 1519, in Frankfurt, the electors chose Charles. He became Emperor Charles V, ruling over Spain and its expanding empire in the Americas, the Netherlands, much of Italy and the Holy Roman Empire. It was said that the sun never set on his lands."
+]},
+{h:"How it played out",p:[
+"For the Fuggers, the rewards were real but came with risk. They gained access to some of the most valuable assets in Spain, including revenues from the lands of the military orders and rights to the mercury mines of Almadén, essential for refining silver from the Americas. But a bank that lends to a single, all-powerful customer is only as safe as that customer's willingness to pay, and emperors could always find reasons to delay.",
+"Charles was now one of the most powerful men in the world, and one of the most indebted. Repayment was slow. In 1523 Fugger wrote him a famously blunt letter, reminding the emperor that it was well known he could not have won the crown without Fugger's help, and asking him to pay what he owed. Few subjects ever spoke to an emperor that way. Charles did pay, partly in money and partly by handing over valuable rights, including revenues from Spanish lands and mines.",
+"The two became chained together. The Habsburgs needed the Fuggers' money for wars against France, the Ottomans and later the Protestant princes. The Fuggers needed the Habsburgs to keep paying, which they did not always do. Later Habsburg rulers defaulted on their debts several times, and the Fugger fortune eventually suffered badly.",
+"Jakob Fugger died in 1525. In Augsburg he left something unusual: the Fuggerei, a walled settlement of homes he had founded for poor Catholic families, who paid a token rent of one guilder a year and were asked to pray for the Fugger family. It still exists, the oldest social housing complex in the world in use, and the rent is still the equivalent of that single guilder."
+]},
+{h:"Why it matters",p:[
+"This is the Banker's grey mask: money turned into power, quietly, through the rules of the game. Was it corruption? By modern standards, plainly. By the standards of the time, buying electors was simply how imperial elections were done, and Francis was trying to buy them too. Fugger just did it better, with more money and smarter conditions.",
+"There is also a story here about how bankers think. Fugger was not sentimental about the Habsburgs. He backed them because his loans, his mines and his contracts depended on them, and because he judged they could win. Once he had made that bet, he made sure it paid off, by putting conditions on every florin. Modern lenders do the same when they back a company, a party or a government: they choose the side they need, and then make it hard for the other side to win.",
+"Was it good or bad for Europe? Charles V's reign brought wars, religious conflict and the conquest of much of the Americas. It also held together a vast realm. Reasonable people can argue for a long time about what would have happened if France had won.",
+"What is clear is that the man with the money did not just finance the result. He chose it. It is worth noticing, in any election, deal or family decision, who is paying for it, and what they expect to be repaid."
+]}
+],
+[
+{h:"The world",p:[
+"In the late 1800s and early 1900s, the world wanted rubber. Bicycles, then cars, needed tyres. Industry needed belts, hoses, insulation. The best rubber came from trees that grew wild in the Amazon rainforest, and tapping them required workers spread out over huge areas of jungle, far from any town, law or court.",
+"The Putumayo river runs through the forest where Colombia and Peru meet. At the time, the border there was disputed and barely governed. The region was home to Indigenous peoples including the Huitoto, Bora, Andoke and others, who lived in scattered communities along the rivers."
+]},
+{h:"The players",p:[
+"Julio César Arana, who began as a small trader in hats and goods in the Peruvian river town of Iquitos and became one of the richest rubber barons in the Amazon. His company, which in 1907 was registered in London as the Peruvian Amazon Company, with British directors and investors, and with British-born overseers recruited from Barbados. Indigenous workers who collected the rubber, and the armed men, some of them Indigenous youths taken from their communities, who enforced the system. Walter Hardenburg, a young American engineer who travelled through the region. And Roger Casement, a British consul with a record of investigating abuses in the Congo."
+]},
+{h:"The groundwork",p:[
+"Arana and his partners moved into the Putumayo in the early 1900s, buying out or forcing out other traders. The company claimed it simply bought rubber from Indigenous people in exchange for goods. In reality, there was no free market at all.",
+"The system ran on debt. Workers were advanced goods, cloth, tools, machetes, a shotgun, at prices the company set, and were told they owed rubber in return. The amount they owed was written in the company's books, which the workers could not read and had no way to challenge. The goods were overpriced and the rubber was undervalued, so the debt rarely shrank."
+]},
+{h:"The move",p:[
+"Distance helped the system hide. The Putumayo was weeks of travel from the nearest city, through rivers and forest. Letters were slow. The people being abused had no access to courts, newspapers or consuls, and many spoke no Spanish. The overseers knew that almost nothing they did would ever be seen by anyone with the power to stop it.",
+"The trick was that the debt could never be paid off. Whenever a worker brought in rubber, new advances were added to the old balance. Reports from the time, including a US diplomatic account, describe exactly this: a ledger designed so that people would always owe. And a person who always owes can be ordered to keep working, forever, in the name of settling an account.",
+"Behind the ledger stood force. Quotas were set for how much rubber each worker had to bring in. Those who fell short were punished, often brutally. Investigators later documented floggings, hostage-taking of families, starvation and killings on a terrible scale. Communities were torn apart. Fear made the system run, and the books made it look like business.",
+"In London, meanwhile, the company's directors attended meetings, reviewed figures and raised money from investors. Many later claimed they had no idea what was happening in the forest. Critics asked how hard they had looked."
+]},
+{h:"How it played out",p:[
+"Hardenburg had gone to the Amazon with a friend looking for work on a railway project. Travelling down the Putumayo, they ran into Arana's men, who seized their goods and held them. After his release, Hardenburg spent months collecting testimony and documents from people who had worked in the region before taking them to London. Arana's company dismissed him as a blackmailer and a liar.",
+"In 1909 Walter Hardenburg, who had been briefly captured by the company's men, published his account of the Putumayo in a London magazine called Truth, under the headline The Devil's Paradise. The story caused a sensation and embarrassed the British government, since this was a British-registered company. The Foreign Office sent Roger Casement to investigate, along with a commission from the company itself.",
+"He recorded what he saw in a diary and in careful written statements, including the testimony of overseers who admitted their own part in the abuses. He also noted the scars on many of the people he met. His report named individuals and described the system in detail, making it hard for the company to claim it was all rumour.",
+"Casement travelled through the region in 1910, interviewing Barbadian overseers and Indigenous survivors, and wrote a detailed report. When it was published in 1912, it caused an outcry. Casement estimated that tens of thousands of Indigenous people had died; historians still give estimates in that range. Parliament held an inquiry. The Peruvian Amazon Company had already gone into liquidation, and it was wound up.",
+"Arana was never properly punished. He went on to become a senator in Peru and died decades later. Casement, knighted for his work, later turned against the British Empire over Irish independence and was executed for treason in 1916. The rubber boom itself collapsed soon after, when plantations in Asia, grown from seeds smuggled out of Brazil, produced rubber far more cheaply."
+]},
+{h:"Why it matters",p:[
+"None of this happened in secret from the money. Shares in the company were traded in London. Rubber from the Putumayo was sold in Europe and America and ended up in tyres, raincoats and machine parts used by people who never imagined where it came from. The system looked, from the outside, like any other colonial trading company, with directors, accounts and dividends. That respectability was part of what kept it alive.",
+"This is the Banker at his darkest: debt used as a chain. The violence in the Putumayo was horrific, but what made the system work, and made it look respectable from London, was the ledger. Advances, balances, accounts due. The language of ordinary business was used to turn free people into property.",
+"Versions of that trap still exist: bonded labour in brick kilns and farms, where a loan from an employer can never be repaid; workers whose wages are held back to cover fees for recruiters; families who borrow for a wedding or a medical bill and end up working for years to pay the interest.",
+"It is worth asking, whenever someone is told they owe, who keeps the books, who sets the prices, and whether the debt was ever meant to end. And for anyone who invests money far away, the Putumayo asks a harder question: how much do you want to know about how your returns are made?"
+]}
+]
+];
