@@ -71,36 +71,340 @@ window.GROW = {
 ["Decision-making","Choosing, committing and living with it.","Make one decision you've been postponing, today, and don't reopen it for a week.","Leaders are often judged less on being right than on deciding at all."],
 ["Resistance","Refusing what's wrong, even when it costs you.","Practise one polite, firm \"no\" this week to something you'd normally go along with.","Every consumer who took a company to court and won made the next customer's life easier."]]}
 };
-// Two reflections per card: [the line that lands, the thought that follows, abilities it touches]
+// Advice from each character, two per card: [heading, body, something to notice or try, abilities it draws on]
 window.GHACK = {
-"♥":[
-["Somewhere today, someone is waiting for you to notice them.","The way you look, the way you greet, the way you listen: these are not small things. They are how other people find out whether they belong near you.",["Appearance","Empathy","Belonging"]],
-["The people who love you can't read your mind.","Affection that stays inside you helps no one. Most relationships don't end in a fight; they fade because nobody said the warm thing out loud.",["Affection","Relationships","Social confidence"]]],
-"♥♦":[
-["The gifts you forget giving are the ones people remember forever.","A meal sent at the right time, a bill quietly paid, a hand held out in trouble. This is what your name will mean long after you've left the room.",["Generosity","Material support","Reputation"]],
-["Money unspoken between people you love slowly turns into distance.","Most family wounds aren't about money. They're about the conversation nobody had about it.",["Financial relationships","Presentation","Prestige"]]],
-"♦":[
-["Enough is a number. If you don't know yours, no amount will ever feel like it.","Knowing what you have and what it's worth is not greed. It's the quiet calm of not being afraid of next month.",["Financial literacy","Valuation","Material security"]],
-["Everything you own is either working for you, or slowly leaving you.","What you keep, protect and pass on says more about you than what you earn.",["Ownership","Savings","Asset preservation"]]],
-"♥♣":[
-["Every person you meet knows something you never will, unless you ask.","A language, a recipe, a story from their village. The world gets bigger one conversation at a time.",["Cultural literacy","Languages","Collaborative learning"]],
-["You are only ever one introduction away from a different life.","Most doors open because someone, somewhere, said your name kindly in a room you weren't in.",["Networking","Communities","Social etiquette"]]],
-"♦♣":[
-["Someone, somewhere, is quietly getting paid for a problem you complain about every day.","The difference between a grumble and a business is the moment you ask: what if I fixed this?",["Entrepreneurship","Innovation","Commercial understanding"]],
-["The skill you keep putting off is the one your future self needed most.","Hands and minds that keep learning never stay without work for long.",["Professional skills","Productive resources"]]],
-"♣":[
-["You are not finished. Nobody ever told you that you had to stop growing.","The mind you have at forty is the one you chose to feed at twenty-five. It is never too late to start feeding it again.",["Intelligence","Knowledge","Technological proficiency"]],
-["Your hands remember things your mind has forgotten.","Making something slowly and well, a dish, a drawing, a repaired chair, gives back a kind of peace no screen ever will. And the body that carries you deserves the same care.",["Creativity","Craftsmanship","Physical capabilities"]]],
-"♥♠":[
-["People forget what you said. They never forget how you made them feel heard.","The most magnetic person in any room is usually the one who listens hardest.",["Charisma","Voluntary allegiance","Leadership"]],
-["Your story is the only thing nobody else can tell.","When you speak from what you've lived, people lean in. That is where all influence begins.",["Storytelling","Public speaking","Cultural influence"]]],
-"♦♠":[
-["Freedom is being able to walk away, and knowing you'll be okay.","Every rupee saved is a little more room to say no to a bad job, a bad deal, a bad situation.",["Financial independence","Freedom to exit","Alternatives"]],
-["You can't bargain with someone when you have nowhere else to go.","Options are a kind of dignity. Quietly building them is how you stop being pushed around.",["Negotiation","Economic leverage","Alternatives"]]],
-"♣♠":[
-["Busy is not the same as moving forward.","A few quiet minutes deciding what really matters can save a whole week of running in circles.",["Strategy","Planning","Organisational effectiveness"]],
-["Half the hurt between people comes from words that meant one thing and landed as another.","Saying it clearly is a kindness, not a skill.",["Communication","Coordination","Administration"]]],
-"♠":[
-["Somewhere along the way, you may have started living a life that other people chose for you.","It's never too late to ask: is this what I want, or only what was expected?",["Autonomy","Independent judgement","Decision-making"]],
-["Every time you say yes when you mean no, you lend away a piece of yourself.","A calm, kind no is not selfish. It's how you keep enough of you to give to the people who matter.",["Boundaries","Assertiveness","Resistance"]]]
+ "♥": [
+  [
+   "Looks open doors before words do",
+   "It's unfair, and it's true: people decide how warmly to receive you in the first few seconds, mostly from how you look and carry yourself. You don't have to like that rule to use it. Most people dress for comfort every day and then wonder why some rooms feel cold.",
+   "Before your next important gathering, ask what the room expects, and decide on purpose whether to match it or break it.",
+   [
+    "Appearance",
+    "Social confidence"
+   ]
+  ],
+  [
+   "Every circle has people just outside it",
+   "Closeness needs edges; a group where everyone is welcome is rarely close. But the people you keep out remember it far longer than the people you let in. Being choosy is fine. Being choosy without noticing is how cliques turn cruel.",
+   "Look at your closest group and name the one person who is always at its edge. Decide, honestly, whether you want them in or out.",
+   [
+    "Belonging",
+    "Relationships",
+    "Empathy"
+   ]
+  ]
+ ],
+ "♥♦": [
+  [
+   "Every gift carries a quiet invoice",
+   "Shagun, favours, a free lunch: in most families and businesses, giving creates a debt, even when nobody says so. That isn't wrong; it's how trust gets built. It goes wrong when you pretend there's no invoice, or when someone can't afford to repay.",
+   "Next time you accept something generous, ask what you'll be expected to give back, and whether you're happy to.",
+   [
+    "Generosity",
+    "Financial relationships"
+   ]
+  ],
+  [
+   "Generosity is also a way to hold power",
+   "The person who always pays, always lends and always helps often ends up making the decisions too. Sometimes that's leadership. Sometimes it's control dressed as kindness, and the people around you feel the difference before you do.",
+   "Think of someone you help a lot. Would they feel free to say no to you?",
+   [
+    "Material support",
+    "Prestige",
+    "Reputation"
+   ]
+  ]
+ ],
+ "♦": [
+  [
+   "Know your number, or someone else will set it",
+   "If you don't know what your time, work or things are worth, the other person will decide for you, and they'll rarely round up. Valuing yourself isn't greed. Underpricing quietly teaches everyone what you'll accept.",
+   "Write down what you'd charge for your work if a stranger asked today. Compare it with what you actually get.",
+   [
+    "Valuation",
+    "Financial literacy"
+   ]
+  ],
+  [
+   "Owning things also owns you",
+   "A house, a car, a business, even a full wardrobe come with upkeep, worry and obligations. Some are worth it; ownership is how families build security. But plenty of people work hard just to maintain things they barely use.",
+   "List your three biggest possessions and ask of each: is it working for me, or am I working for it?",
+   [
+    "Ownership",
+    "Asset preservation",
+    "Material security"
+   ]
+  ]
+ ],
+ "♥♣": [
+  [
+   "The people you learn from limit what you can learn",
+   "Most of us learn only from people who look, speak and earn like us, so we keep hearing the same ideas. The fastest way to grow is to sit with people slightly outside your world. It's uncomfortable at first, and that discomfort is usually the learning.",
+   "This month, have one real conversation with someone from a different background, profession or generation, and ask more than you speak.",
+   [
+    "Cultural literacy",
+    "Languages",
+    "Networking"
+   ]
+  ],
+  [
+   "Every community charges a membership fee",
+   "Every group you belong to, from a club to a family to a company, gives you support and asks for conformity in return. That trade is often worth it. Just know which of your opinions you've quietly stopped saying out loud to stay in.",
+   "Name one thing you believe but don't say in one of your groups. Decide if staying quiet is still worth it.",
+   [
+    "Communities",
+    "Social etiquette"
+   ]
+  ]
+ ],
+ "♦♣": [
+  [
+   "Study the rival you resent",
+   "Watching someone do better stings, and most people look away. The useful move is to study them closely: what they charge, how they speak to customers, what they don't bother doing. Copying blindly is weak; learning from someone you dislike is a skill.",
+   "Pick one competitor or colleague who's ahead of you and write down three things they do that you don't.",
+   [
+    "Commercial understanding",
+    "Innovation"
+   ]
+  ],
+  [
+   "A skill is only worth what someone pays for it",
+   "Being brilliant at something nobody needs is a hobby, not a profession. That sounds harsh, but it frees you: you can keep the hobby and still build one skill the market rewards.",
+   "Ask two people who pay for work like yours what they wish they could find. Listen for the gap.",
+   [
+    "Professional skills",
+    "Entrepreneurship"
+   ]
+  ]
+ ],
+ "♣": [
+  [
+   "Your body is part of your intelligence",
+   "Sleep, strength and stamina change how clearly you think, how patient you are and how risky your choices get. Most people treat the body as a vehicle for the mind, then wonder why their thinking is foggy by evening.",
+   "For one week, notice how your decisions differ on days you slept well and days you didn't.",
+   [
+    "Physical capabilities",
+    "Intelligence"
+   ]
+  ],
+  [
+   "Not every question needs answering",
+   "Curiosity built medicine, and it also built weapons. Learning something new is usually good, but some knowledge changes what you're capable of, and that changes you. The grown-up question isn't 'can I find out?' but 'what will I do once I know?'",
+   "Next time you're tempted to dig into something, like someone's phone, a secret or a rumour, ask what you'd do with the answer.",
+   [
+    "Knowledge",
+    "Technological proficiency"
+   ]
+  ]
+ ],
+ "♥♠": [
+  [
+   "People follow feelings, not arguments",
+   "The person who wins a room is rarely the one with the best facts. It's the one who makes people feel something: proud, safe, angry or hopeful. You can use that to lead well, or watch others use it on you. Either way, notice when you're being moved rather than convinced.",
+   "After the next speech, ad or forwarded message that stirs you, ask what exactly it wanted you to feel, and why.",
+   [
+    "Storytelling",
+    "Charisma",
+    "Cultural influence"
+   ]
+  ],
+  [
+   "Loyalty can be exploited",
+   "Being loyal to a leader, a party or a family is one of the best things about people. It's also what makes ordinary people defend things they'd never do themselves. Loyalty that can't ask questions has quietly become obedience.",
+   "Think of a person or group you're loyal to. What's one thing they could do that would make you walk away?",
+   [
+    "Voluntary allegiance",
+    "Leadership"
+   ]
+  ]
+ ],
+ "♦♠": [
+  [
+   "Whoever needs the deal less sets the terms",
+   "In salary talks, rent, business and even family money, the person who can walk away gets the better deal. It isn't fair, but it's reliable. Building the ability to walk away, through savings and options, matters more than any negotiation trick.",
+   "In your most important money relationship (job, client, landlord), ask honestly: who needs whom more right now?",
+   [
+    "Negotiation",
+    "Alternatives",
+    "Freedom to exit"
+   ]
+  ],
+  [
+   "Lending money changes the relationship",
+   "A loan to a friend or relative can save them, and it can also quietly turn love into awkwardness and gratitude into resentment. Some people lend only what they could afford to lose, and treat getting it back as a bonus.",
+   "Before you next lend money, decide: if this never came back, would I still be glad I gave it?",
+   [
+    "Financial independence",
+    "Economic leverage"
+   ]
+  ]
+ ],
+ "♣♠": [
+  [
+   "Systems beat good intentions",
+   "Rules, routines and paperwork sound boring, but they decide what actually happens once you've left the room. Places that run well aren't full of better people; they're full of better systems. And a badly designed system can make decent people do harm.",
+   "Pick one recurring hassle at home or work and fix the system around it, not the person involved.",
+   [
+    "Administration",
+    "Organisational effectiveness"
+   ]
+  ],
+  [
+   "Whoever holds the information holds the room",
+   "In any group, the person who knows the most, about schedules, money or who said what, quietly holds the most influence. That can be used to coordinate everyone or to control them. Often the most powerful person in an office isn't the boss.",
+   "In your workplace or family, who knows the most? Watch whether they use it to help or to hold on.",
+   [
+    "Communication",
+    "Coordination",
+    "Strategy"
+   ]
+  ]
+ ],
+ "♠": [
+  [
+   "Saying no is a skill, not a mood",
+   "Most people say yes out of habit, and resentment builds later. A clear no, said early and calmly, is often kinder than a reluctant yes. But boundaries can also become walls: refusing everything is just another way of not engaging.",
+   "This week, count each time you say yes when you mean no. Just count.",
+   [
+    "Boundaries",
+    "Assertiveness"
+   ]
+  ],
+  [
+   "Being in charge means being blamed",
+   "Authority looks attractive from below. From inside, it means decisions where someone always loses, and you're the one they're angry with. People who crave power often handle it worst; those who accept it reluctantly often handle it best.",
+   "Think of a decision you're avoiding because someone will be unhappy. Decide who that someone should be.",
+   [
+    "Decision-making",
+    "Autonomy"
+   ]
+  ]
+ ],
+ "JOKER": [
+  [
+   "Some rules exist only because nobody questioned them",
+   "A lot of 'this is how it's done' is just habit, and breaking those rules can be the most creative thing you do. Breaking the rules that protect other people is just selfishness with good timing. The skill is telling the two apart.",
+   "Name one rule you follow without knowing why, and find out where it came from.",
+   []
+  ],
+  [
+   "Being underestimated is an advantage",
+   "People who aren't taken seriously are watched less, expected less and resisted less. Many outsiders win precisely because nobody saw them coming. It cuts both ways: someone you've dismissed may be playing a game you haven't noticed.",
+   "Who around you do you take least seriously? Spend five minutes thinking about what they might want.",
+   []
+  ]
+ ]
+};
+// Words of wisdom: real quotes with the person they come from
+window.QUOTES = {
+ "♥": [
+  [
+   "The opposite of love is not hate, it's indifference.",
+   "Elie Wiesel"
+  ],
+  [
+   "We have all known the long loneliness, and we have learned that the only solution is love and that love comes with community.",
+   "Dorothy Day"
+  ]
+ ],
+ "♥♦": [
+  [
+   "No one has ever become poor from giving.",
+   "Anne Frank"
+  ],
+  [
+   "By gifts one makes slaves, as by whips one makes dogs.",
+   "Inuit saying, recorded by Peter Freuchen"
+  ]
+ ],
+ "♦": [
+  [
+   "Price is what you pay. Value is what you get.",
+   "Warren Buffett"
+  ],
+  [
+   "Beware of little expenses; a small leak will sink a great ship.",
+   "Benjamin Franklin"
+  ]
+ ],
+ "♥♣": [
+  [
+   "The limits of my language mean the limits of my world.",
+   "Ludwig Wittgenstein"
+  ],
+  [
+   "Until the lions have their own historians, the history of the hunt will always glorify the hunter.",
+   "African proverb, as told by Chinua Achebe"
+  ]
+ ],
+ "♦♣": [
+  [
+   "The best way to predict the future is to invent it.",
+   "Alan Kay"
+  ],
+  [
+   "There is nothing so useless as doing efficiently that which should not be done at all.",
+   "Peter Drucker"
+  ]
+ ],
+ "♣": [
+  [
+   "The important thing is not to stop questioning.",
+   "Albert Einstein"
+  ],
+  [
+   "Now I am become Death, the destroyer of worlds.",
+   "J. Robert Oppenheimer, quoting the Bhagavad Gita"
+  ]
+ ],
+ "♥♠": [
+  [
+   "A leader is best when people barely know he exists.",
+   "Lao Tzu, Tao Te Ching"
+  ],
+  [
+   "Mass movements can rise and spread without belief in a God, but never without belief in a devil.",
+   "Eric Hoffer"
+  ]
+ ],
+ "♦♠": [
+  [
+   "The borrower is servant to the lender.",
+   "Proverbs 22:7"
+  ],
+  [
+   "Money is a good servant but a bad master.",
+   "Old proverb"
+  ]
+ ],
+ "♣♠": [
+  [
+   "Plans are worthless, but planning is everything.",
+   "Dwight D. Eisenhower"
+  ],
+  [
+   "Appear weak when you are strong, and strong when you are weak.",
+   "Sun Tzu, The Art of War"
+  ]
+ ],
+ "♠": [
+  [
+   "Power tends to corrupt, and absolute power corrupts absolutely.",
+   "Lord Acton"
+  ],
+  [
+   "No man is free who is not master of himself.",
+   "Epictetus"
+  ]
+ ],
+ "JOKER": [
+  [
+   "Well-behaved women seldom make history.",
+   "Laurel Thatcher Ulrich"
+  ],
+  [
+   "Disobedience, in the eyes of anyone who has read history, is man's original virtue.",
+   "Oscar Wilde"
+  ]
+ ]
 };

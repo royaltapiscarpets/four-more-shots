@@ -93,7 +93,7 @@ h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:70
 .cw{position:absolute;top:150px;width:var(--cw);height:calc(var(--cw)*1.4);cursor:pointer;transition:left .35s,top .35s,transform .35s,filter .3s;border:0;padding:0;background:none;--cw:clamp(78px,12vw,124px)}
 .cw:hover:not([disabled]),.cw:focus-visible{translate:0 -14px}.cw:focus-visible{outline:3px solid var(--acc2);outline-offset:4px;border-radius:10px}
 .cw.dim{filter:saturate(.55)}.cw.dim .bk::after{content:"";position:absolute;inset:0;background:var(--bg);opacity:.72}
-.cw.lead{z-index:60!important;transform-origin:50% 0}.cw:not(.lead) .fr{visibility:hidden}
+.cw.lead{z-index:60!important;transform-origin:50% 0}.cw:not(.lead):not(.past) .fr{visibility:hidden}.cw.past{filter:saturate(.8)}
 .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .45s}
 .f{position:absolute;inset:0;border-radius:9px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.25),0 6px 14px rgba(0,0,0,.12)}
 .bk{background:#fff;border:.5px solid #cfcac0}.bk svg{position:absolute;inset:0;width:100%;height:100%}
@@ -123,7 +123,7 @@ h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:70
 @media(max-width:760px){.ihero .wrap{grid-template-columns:minmax(0,1fr)}#bigSym{order:-1;max-width:240px;margin:0 auto}}
 .ihero .chip{background:color-mix(in srgb,var(--bg) 70%,transparent);margin:0 6px 6px 0}
 #names{font-size:clamp(44px,7vw,76px);font-weight:800;margin:8px 0 4px}
-#sub{font:400 30px Georgia,serif;color:var(--fi);margin:0;letter-spacing:2px}#sub span{display:block;letter-spacing:0;font:500 17px "Red Hat Text",sans-serif;color:var(--ink);margin-top:4px}
+#sub{font:400 30px Georgia,serif;color:var(--fi);margin:0;letter-spacing:2px}#sub span:not(.r){display:block;letter-spacing:0;font:500 17px "Red Hat Text",sans-serif;color:var(--ink);margin-top:4px}
 #lede{font-size:18px;margin:16px 0 0;max-width:56ch}
 #bigSym .por{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 20px rgba(0,0,0,.18))}
 #strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}@media(max-width:560px){#strip{grid-template-columns:minmax(0,1fr)}}
@@ -155,6 +155,7 @@ details.story summary::-webkit-details-marker{display:none}details.story summary
   <div class="ihero"><div class="wrap"><div><div id="chips"></div><h2 id="names"></h2><p id="sub"></p><p id="lede"></p><div id="strip"></div></div><div id="bigSym"></div></div></div>
   <div class="wrap" id="body"></div>
  </div>
+ <div class="reader" id="reader" hidden><div class="rdin" id="rdin" tabindex="-1" role="dialog" aria-modal="true"></div></div>
 </section>
 <style>
 .glance{background:var(--soft);border-radius:22px;padding:20px 24px;margin:26px 0 10px;columns:2 300px;column-gap:32px}
@@ -252,6 +253,28 @@ details.story summary::-webkit-details-marker{display:none}details.story summary
 .plate{overflow:hidden}.plate .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.plate .yr{z-index:1}
 .sfig{margin:0;padding:0 22px}.sfig img{width:100%;max-height:420px;object-fit:cover;border-radius:18px;display:block}.sfig figcaption{font-size:12px;color:var(--mute);margin-top:6px}.sfig a{color:var(--mute)}
 .nimg{margin:-20px -20px 4px;position:relative}.nimg img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:20px 20px 0 0}.nimg figcaption{position:absolute;right:8px;bottom:6px;font-size:10px;background:rgba(0,0,0,.45);border-radius:6px;padding:2px 6px}.nimg a{color:#fff;text-decoration:none}
+#chips:empty,#strip:empty{display:none}
+.scards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.scard{display:flex;flex-direction:column;text-align:left;border-radius:22px;overflow:hidden;cursor:pointer;padding:0;font:inherit;border:1px solid var(--rule);transition:transform .2s,box-shadow .2s;min-height:220px}
+.scard:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.12)}.scard:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.scimg{display:block;aspect-ratio:16/10;overflow:hidden}.scimg img{width:100%;height:100%;object-fit:cover;display:block}
+.scb{display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;flex:1}
+.scy{font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.65}.sct{font:800 22px/1.2 "Red Hat Display",sans-serif}.scw{font-size:14px;opacity:.75}.scr{margin-top:auto;padding-top:10px;font-size:14px;font-weight:700}
+.t-w{background:#fff;color:#1d2230}.t-g{background:#c9ccd1;color:#1d2230;border-color:#b5b9bf}.t-b{background:#141519;color:#f2f2f2;border-color:#141519}
+.reader{position:fixed;inset:0;z-index:200;background:rgba(10,12,16,.55);display:flex;justify-content:center;align-items:flex-start;padding:4vh 16px;overflow:hidden}
+.reader[hidden]{display:none}
+.rdin{position:relative;width:min(760px,100%);max-height:92vh;overflow-y:auto;border-radius:24px;padding:28px clamp(20px,5vw,48px) 40px;outline:none;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.rdin.t-g{background:#d4d7dc}.rdin.t-b a,.rdin.t-b figcaption{color:#bbb}
+.rdx{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:50%;border:0;background:rgba(127,127,127,.25);color:inherit;font-size:26px;cursor:pointer;margin:-8px -12px 0 0;z-index:2}
+.rfig{margin:0 0 18px}.rfig img{width:100%;max-height:380px;object-fit:cover;border-radius:16px;display:block}.rfig figcaption{font-size:12px;opacity:.7;margin-top:6px}.rfig a{color:inherit}
+.rdy{font-size:13px;opacity:.7;margin:0 0 4px}.rdt{color:inherit;font:800 clamp(28px,5vw,40px)/1.1 "Red Hat Display",sans-serif;margin:0 0 18px}
+.rdtext h5{color:inherit;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:22px 0 6px;opacity:.75}.rdtext p{margin:0 0 14px;font-size:17px;line-height:1.75}
+.rdside{margin-top:24px;border-top:1px solid rgba(127,127,127,.35);padding-top:18px}.rdside .feel{font:700 20px/1.4 "Red Hat Display",sans-serif;margin:0 0 10px;background:none;border:0;padding:0;color:inherit}.rdside .shows{font-size:15px;margin:0}.rdside .shows b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.7}
+@media(max-width:600px){.reader{padding:0}.rdin{max-height:100vh;height:100vh;border-radius:0}}
+.advice{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.adv{border:1px solid var(--rule);border-radius:20px;padding:22px 24px;background:var(--bg)}.adv h5{font:800 20px/1.25 "Red Hat Display",sans-serif;margin:0 0 8px;color:var(--ink)}.adv p{margin:0 0 12px;font-size:16px}
+.atry{background:var(--fb,var(--soft));border-radius:12px;padding:10px 14px;font-size:15px!important;margin:0!important}.atry b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--fi,var(--mute))}
+.again{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:6px 12px;margin:4px 3px;font:600 13px "Red Hat Text",sans-serif;color:var(--ink);cursor:pointer;min-height:36px}.again:hover{border-color:var(--acc2)}
 footer{border-top:1px solid var(--rule);padding:30px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </style>
 <section class="view" id="concept" hidden>
@@ -276,7 +299,7 @@ footer{border-top:1px solid var(--rule);padding:30px 0 40px;color:var(--mute);fo
 const D=window.DECK,KEYS=Object.keys(D);
 const FAM=k=>k==="JOKER"?"J":[...k].pop();
 const COL=["var(--good)","var(--grey)","var(--bad)","var(--wild)"],LV=["Constructive","Grey","Destructive","Wild"];
-const KEY="fms-deck-v2";
+const DAY=864e5;const DEMO=/[?&]demo/.test(location.search);const KEY=DEMO?"fms-demo":"fms-deck-v2";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const red=c=>c==="♥"||c==="♦";
 const sym=k=>k==="JOKER"?"★":[...k].map(c=>red(c)?'<span class="r">'+c+'</span>':c).join("");
@@ -287,6 +310,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const fresh=()=>({order:shuffle(KEYS),drawn:[]});
 let S=load();
 if(!S||!S.order||S.order.length!==KEYS.length||(S.drawn.length>=KEYS.length&&!drawnToday()))S=fresh();
+if(DEMO&&(!S.demo)){const now=Date.now();S=fresh();S.demo=1;S.drawn=[0,1,2].map(i=>({k:S.order[i],t:now-(4-i)*864e5}));S.drawn.push({k:S.order[3],t:now-2*36e5})}
 save(S);
 const $=id=>document.getElementById(id);
 $("date").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
@@ -307,7 +331,7 @@ function face(k){
   const st=k==="JOKER"?'<span class="jk">JOKER</span>':[...k].map(c=>'<span class="'+(red(c)?"r":"")+'">'+c+'</span>').join("");
   return '<div class="idx tl">'+st+'</div><div class="pip">'+portrait(k)+'</div><div class="idx br">'+st+'</div>';
 }
-const DAY=864e5;
+
 const startOf=x=>x.t||new Date(x.d.split("-").map(Number).reduce((a,v,i)=>(i==0?a.setFullYear(v):i==1?a.setMonth(v-1):a.setDate(v),a),new Date(new Date().setHours(0,0,0,0)))).getTime();
 function drawnToday(){const l=S.drawn[S.drawn.length-1];return l&&Date.now()-startOf(l)<DAY?l.k:null}
 let tick=null;
@@ -322,7 +346,7 @@ function timer(){const l=S.drawn[S.drawn.length-1],el=$("timer");if(!drawnToday(
 function layout(){
   const sp=$("spread"),W=sp.clientWidth||900,cw=sp.querySelector(".cw")?.offsetWidth||110;
   const cards=[...sp.querySelectorAll(".cw")],n=cards.length;
-  const base=Math.round(cw*1.4*0.95);const step=n>1?Math.min(cw*.72,(W-cw)/(n-1)):0,start=(W-(cw+step*(n-1)))/2;
+  const base=Math.round(cw*1.4*0.95);const pad=22,step=n>1?Math.min(cw*.72,(W-cw-2*pad)/(n-1)):0,start=(W-(cw+step*(n-1)))/2;
   cards.forEach((c,i)=>{if(c.classList.contains("lead")){c.style.left=(W-cw)/2+"px";c.style.top="0px";c.style.transform="rotate(0) scale(1.4)";return}
     c.style.left=(start+i*step)+"px";c.style.top=(base+Math.abs(i-(n-1)/2)*4)+"px";c.style.transform="rotate("+((i-(n-1)/2)*2.4)+"deg)";c.style.zIndex=i});
 }
@@ -330,18 +354,21 @@ function layout(){
 function render(){
   const sp=$("spread"),tk=drawnToday();
   const left=S.order.filter(k=>!S.drawn.some(x=>x.k===k));
-  const show=tk?left.concat([tk]):left;
+  const past=S.drawn.filter(x=>x.k!==tk).map(x=>x.k);
+  const show=past.concat(left).concat(tk?[tk]:[]);
   $("day").textContent="Day "+Math.min(S.drawn.length+(tk?0:1),KEYS.length)+" of "+KEYS.length;
-  sp.innerHTML=show.map((k,i)=>'<button class="cw'+(tk?(k===tk?" lead":" dim"):"")+'" type="button" data-k="'+k+'" aria-label="'+(k===tk?"Today’s card":"Face-down card")+'"'+(tk?" disabled":"")+'><div class="in"'+(k===tk?' style="transform:rotateY(180deg)"':"")+'><div class="f bk">'+BACK+'</div><div class="f fr">'+face(k)+'</div></div></button>').join("");
+  sp.innerHTML=show.map(k=>{const isP=past.includes(k),up=k===tk||isP;return '<button class="cw'+(k===tk?" lead":isP?" past":(tk?" dim":""))+'" type="button" data-k="'+k+'" aria-label="'+(k===tk?"Today’s card":isP?"Read "+CHARS[k].name+" again":"Face-down card")+'"'+(tk&&!isP?" disabled":"")+'><div class="in"'+(up?' style="transform:rotateY(180deg)"':"")+'><div class="f bk">'+BACK+'</div><div class="f fr">'+face(k)+'</div></div></button>'}).join("");
   layout();timer();
   const prev=S.drawn.filter(x=>x.k!==tk);
-  $("discard").innerHTML=prev.length?"Discarded: "+prev.map(x=>"<b>"+sym(x.k)+"</b>").join(""):"";
+  $("discard").innerHTML=(DEMO?"<b>Demo:</b> pretending you've been drawing for 4 days. ":"")+(prev.length?"The face-up cards are ones you've already drawn. Read one again: "+prev.map(x=>'<button type="button" class="again" data-k="'+x.k+'">'+esc(CHARS[x.k].name)+'</button>').join(""):"");
+  $("discard").querySelectorAll(".again").forEach(b=>b.onclick=()=>{openIssue(b.dataset.k);$("issue").scrollIntoView({behavior:"smooth",block:"start"})});
   if(tk){$("hint").textContent=tk==="JOKER"?"You drew the Joker.":"Today’s card";
-    $("hint2").textContent=left.length?"When the clock runs out, this card is discarded and you draw from the "+left.length+" left.":"That was the last card. A freshly researched deck arrives when the clock runs out.";openIssue(tk)}
+    $("hint2").textContent=left.length?"When the clock runs out, this card joins the face-up pile and you draw from the "+left.length+" left.":"That was the last card. A freshly researched deck arrives when the clock runs out.";openIssue(tk)}
   else{$("hint").textContent=left.length===1?"Last day. The final card picks itself.":"Pick one card. It stays with you for the day.";
     $("hint2").textContent="Tap any card to turn it over.";
     $("issue").style.display="none";
-    sp.querySelectorAll(".cw").forEach(b=>b.onclick=()=>pick(b))}
+    sp.querySelectorAll(".cw:not(.past)").forEach(b=>b.onclick=()=>pick(b))}
+  sp.querySelectorAll(".cw.past").forEach(b=>b.onclick=()=>{openIssue(b.dataset.k);$("issue").scrollIntoView({behavior:"smooth",block:"start"})});
 }
 
 function pick(b){
@@ -353,27 +380,33 @@ function pick(b){
 }
 
 const PLATE='';
+document.addEventListener("click",e=>{const sc=e.target.closest(".scard");if(sc){window._story(+sc.dataset.si);return}
+ if(e.target.closest(".rdx")||e.target.id==="reader"){$("reader").hidden=true;document.body.style.overflow=""}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("reader").hidden){$("reader").hidden=true;document.body.style.overflow=""}});
 
 function openIssue(k){
   const c=D[k],C=CHARS[k],L=(window.LONG||{})[k];$("issue").style.display="block";
   const fam=FAM(k);$("issue").dataset.fam=fam;
   $("bigSym").innerHTML=portrait(k);
-  $("chips").innerHTML=(k==="JOKER"?["Wild card","All four suits"]:[MATRIX.cells[k].comp].concat(c.names)).map(x=>'<span class="chip">'+esc(x)+'</span>').join("");
+  $("chips").innerHTML="";
   $("names").textContent=C.name;
   $("sub").innerHTML=(k==="JOKER"?"♥ ♦ ♣ ♠":sym(k))+' <span>'+esc(k==="JOKER"?"The Joker":MATRIX.cells[k].q)+'</span>';
-  $("strip").innerHTML=C.masks.length===1?'':C.masks.map((m,i)=>'<div class="mask" style="--c:'+COL[i]+'"><small>'+["Constructive","Grey","Destructive"][i]+'</small><b>'+esc(m)+'</b><span>'+esc(c.names[i])+'</span></div>').join("");
+  $("strip").innerHTML="";
   $("lede").textContent=C.intro;
   const beats=s=>'<h5>The players</h5><p class="first">'+esc(s.players)+'</p><h5>The groundwork</h5><p>'+esc(s.ground)+'</p><h5>The move</h5><p>'+esc(s.move)+'</p><h5>How it played out</h5><p>'+esc(s.out)+'</p>';
   const longB=secs=>secs.map((x,j)=>'<h5>'+esc(x.h)+'</h5>'+x.p.map((p,q)=>'<p'+(j===0&&q===0?' class="first"':'')+'>'+esc(p)+'</p>').join("")).join("");
   const mins=secs=>Math.max(1,Math.round(secs.reduce((a,x)=>a+x.p.join(" ").split(/\s+/).length,0)/220));
+  window._story=si=>{const st=c.stories[si],im=(window.MEDIA[k]||[])[si],lg=L&&L[si],tone=st.lvl===3?"w":["w","g","b"][st.lvl];
+   $("rdin").className="rdin t-"+tone;
+   $("rdin").innerHTML='<button type="button" class="rdx" aria-label="Close">×</button>'+(im?'<figure class="rfig"><img src="'+im.src+'" alt="'+esc(im.cap)+'" onerror="this.parentNode.remove()"><figcaption>'+esc(im.cap)+' · Photo: <a href="'+im.link+'" target="_blank" rel="noopener">'+esc(im.by)+'</a></figcaption></figure>':'')+
+   '<p class="rdy">'+esc(st.year)+' · '+esc(st.where)+'</p><h3 class="rdt">'+esc(st.title)+'</h3><div class="rdtext">'+(lg?longB(lg):beats(st))+'</div><div class="rdside"><p class="feel">'+esc(st.feel)+'</p><p class="shows"><b>What it shows</b>'+esc(st.shows)+'</p></div>';
+   $("reader").hidden=false;document.body.style.overflow="hidden";$("rdin").scrollTop=0;$("rdin").focus()};
   $("body").innerHTML=
-  '<div class="sec"><h3>'+(c.joker?"The wild story":"The three masks of "+esc(C.name))+'</h3><span>'+(c.joker?"Every suit in play, no place on the line":"Tap a mask to read its story")+'</span></div>'+
-  c.stories.map((s,si)=>{const cc=COL[s.lvl];const im=(window.MEDIA[k]||[])[si];const fam2=FAM(k);const lg=L&&L[si];const tag=s.lvl===3?"Wild · "+s.suits:C.masks[s.lvl]+" · "+c.names[s.lvl];
-  return '<details class="story" style="--c:'+cc+'"><summary><div class="plate"><i class="ti ti-'+s.icon+'" aria-hidden="true"></i>'+(im?'<img class="pimg" src="'+im.src+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<span class="yr">'+esc(s.year)+'</span></div><div><p class="tag">'+esc(tag)+'</p><h4>'+esc(s.title)+'</h4><p class="where">'+esc(s.where)+(lg?' · '+mins(lg)+' min read':'')+'</p></div><span class="tog" aria-hidden="true">+</span></summary>'+
-  (im?'<figure class="sfig"><img src="'+im.src+'" alt="'+esc(im.cap)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>'+esc(im.cap)+' · Photo: <a href="'+im.link+'" target="_blank" rel="noopener">'+esc(im.by)+'</a></figcaption></figure>':'')+'<div class="sbody"><div class="beats">'+(lg?longB(lg):beats(s))+'</div>'+
-  '<aside class="side"><p class="feel">'+esc(s.feel)+'</p><p class="shows"><b>What it shows</b>'+esc(s.shows)+'</p></aside></div></details>'}).join("")+
-  (window.GHACK[k]?'<div class="sec"><h3>Something to sit with</h3><span>From '+esc(C.name)+'</span></div><div class="hacks3">'+window.GHACK[k].map(h=>'<div class="hk"><h5>'+esc(h[0])+'</h5><p>'+esc(h[1])+'</p><div class="hu">'+h[2].map(u=>'<span>'+esc(u)+'</span>').join("")+'</div></div>').join("")+'</div>':'')+
-  '<div class="sec"><h3>Words of wisdom</h3><span>From '+esc(C.name)+'</span></div><div class="wis">'+C.wisdom.map(w=>'<blockquote><p>'+esc(w)+'</p><cite>'+esc(C.name)+'</cite></blockquote>').join("")+'</div>'+
+  '<div class="sec"><h3>Stories of '+esc(C.name.replace(/^The /,"the "))+'</h3><span>'+(c.joker?"One wild story":"From the bright side to the dark side")+'</span></div><div class="scards">'+
+  c.stories.map((s,si)=>{const im=(window.MEDIA[k]||[])[si];const lg=L&&L[si];const tone=s.lvl===3?"w":["w","g","b"][s.lvl];
+  return '<button type="button" class="scard t-'+tone+'" data-si="'+si+'">'+(im?'<span class="scimg"><img src="'+im.src+'" alt="" loading="lazy" onerror="this.parentNode.remove()"></span>':'')+'<span class="scb"><span class="scy">'+esc(s.year)+'</span><span class="sct">'+esc(s.title)+'</span><span class="scw">'+esc(s.where)+'</span><span class="scr">Read the story'+(lg?' · '+mins(lg)+' min':'')+' →</span></span></button>'}).join("")+'</div>'+
+  (window.GHACK[k]?'<div class="sec"><h3>What '+esc(C.name.replace(/^The /,"the "))+' would tell you</h3><span>Not rules. Things to notice.</span></div><div class="advice">'+window.GHACK[k].map(h=>'<div class="adv"><h5>'+esc(h[0])+'</h5><p>'+esc(h[1])+'</p><p class="atry"><b>Notice</b>'+esc(h[2])+'</p></div>').join("")+'</div>':'')+
+  '<div class="sec"><h3>Words of wisdom</h3><span>Said by people who lived it</span></div><div class="wis">'+(window.QUOTES[k]||[]).map(w=>'<blockquote><p>'+esc(w[0])+'</p><cite>'+esc(w[1])+'</cite></blockquote>').join("")+'</div>'+
   '<div class="sec"><h3>Go deeper</h3><span>Books, films and moments with '+esc(C.name)+'</span></div><div class="lib">'+C.library.map(x=>'<div class="lb"><span class="lt">'+esc(x[0])+'</span><h5>'+esc(x[1])+'</h5><p>'+esc(x[2])+'</p></div>').join("")+'</div>'+
   '<div class="srcs">Sources: '+c.sources.map(s=>'<a href="'+s[1]+'">'+esc(s[0])+'</a>').join(" · ")+'</div>';
 }
