@@ -45,7 +45,7 @@
    "title": "The kitchen with no head table",
    "where": "Punjab, 1500s to today",
    "year": "1500s",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -57,7 +57,7 @@
    "title": "The feast where you gave it all away",
    "where": "Pacific Northwest coast, 1800s to 1951",
    "year": "1885",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -69,7 +69,7 @@
    "title": "Sold with a halter",
    "where": "England, late 1600s to 1800s",
    "year": "1797",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -81,7 +81,7 @@
    "title": "The trade where no one spoke",
    "where": "West African coast, about 400 BC",
    "year": "430 BC",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -93,7 +93,7 @@
    "title": "A house for one flower",
    "where": "Haarlem and Amsterdam, 1636 to 1637",
    "year": "1637",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -105,7 +105,7 @@
    "title": "Death Star, Fat Boy, Get Shorty",
    "where": "California, 2000 to 2001",
    "year": "2000",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -117,7 +117,7 @@
    "title": "Dinner by moonlight",
    "where": "Birmingham, England, about 1765 to 1813",
    "year": "1765",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -129,7 +129,7 @@
    "title": "Which line is longer?",
    "where": "Swarthmore College, USA, 1951",
    "year": "1951",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -141,7 +141,7 @@
    "title": "Strength through discipline",
    "where": "Cubberley High School, Palo Alto, April 1967",
    "year": "1967",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -153,7 +153,7 @@
    "title": "The farmers who stopped selling cheap",
    "where": "Anand, Gujarat, 1946 onward",
    "year": "1946",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -165,7 +165,7 @@
    "title": "The town of bent necks",
    "where": "Herzogenaurach, Germany, 1948 onward",
    "year": "1948",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -177,7 +177,7 @@
    "title": "Lip, dip, paint",
    "where": "Orange, New Jersey, 1917 onward",
    "year": "1917",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -189,7 +189,7 @@
    "title": "The carpenter who measured the sea",
    "where": "England and the Atlantic, 1730 to 1773",
    "year": "1761",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -201,7 +201,7 @@
    "title": "The doctor who drank the germ",
    "where": "Perth, Australia, 1984",
    "year": "1984",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -213,7 +213,7 @@
    "title": "One man, two inventions",
    "where": "USA, 1921 onward",
    "year": "1921",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -225,7 +225,7 @@
    "title": "Everyone comes home",
    "where": "Antarctica and South Georgia, 1914 to 1916",
    "year": "1915",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -237,7 +237,7 @@
    "title": "The soldier who didn't get the message",
    "where": "Lubang Island, Philippines, 1944 to 1974",
    "year": "1974",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -249,7 +249,7 @@
    "title": "White nights",
    "where": "California and Guyana, 1955 to 1978",
    "year": "1978",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -261,7 +261,7 @@
    "title": "Ten rupees and a photograph",
    "where": "Ahmedabad, 1972 to 1974",
    "year": "1974",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -273,7 +273,7 @@
    "title": "The banker who chose an emperor",
    "where": "Augsburg and Frankfurt, 1519",
    "year": "1519",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -285,7 +285,7 @@
    "title": "The debt that never ended",
    "where": "Putumayo river, Amazon, 1900s to 1912",
    "year": "1910",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -297,7 +297,7 @@
    "title": "Burying the weapons under a tree",
    "where": "Northeastern North America, before European contact",
    "year": "1400s",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -309,7 +309,7 @@
    "title": "The man who never was",
    "where": "London and Huelva, Spain, 1943",
    "year": "1943",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -321,7 +321,7 @@
    "title": "The file on everyone",
    "where": "East Germany, 1950 to 1990",
    "year": "1989",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -333,7 +333,7 @@
    "title": "Fifteen, and not moving",
    "where": "Montgomery, Alabama, March 1955",
    "year": "1955",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -345,7 +345,7 @@
    "title": "\"The experiment requires that you continue\"",
    "where": "Yale University, 1961",
    "year": "1961",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -357,7 +357,7 @@
    "title": "Guards and prisoners",
    "where": "Stanford University, August 1971",
    "year": "1971",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   },
@@ -369,7 +369,7 @@
    "title": "The pirate queen who retired",
    "where": "South China Sea, 1801 to 1810",
    "year": "1810",
-   "long": false,
+   "long": true,
    "status": "live",
    "added": "2026-12-18"
   }
