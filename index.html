@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four More Shots</title>
+<meta name="claude:search" content="A friendly, colourful learning site about the four forces of human life, shown as a deck of playing cards. Draw one of eleven illustrated character cards each day to open its stories, words of wisdom and reading list; play guess-the-card with real news from India and Jaipur; explore an interactive matrix of the four suits and their constructive, grey and destructive sides. Feels like a personality-types site crossed with a card game.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171c);--soft:light-dark(#f5f5f7,#1d2027);--ink:light-dark(#343c4b,#e9ebf0);--mute:light-dark(#6b7280,#a3a9b5);--rule:light-dark(#e3e5ea,#2e323b);--acc:#7a1a2c;--acc2:light-dark(#7a1a2c,#e07a8d);--good:#33a474;--grey:#8a8f99;--bad:#d95d39;--wild:#343c4b;
+--h-bg:light-dark(#f7e4ea,#3a2229);--h-in:light-dark(#b03a5b,#f19ab2);--d-bg:light-dark(#fbf0d9,#3a3020);--d-in:light-dark(#b0761a,#f2c56a);--c-bg:light-dark(#e1f1e8,#1f3328);--c-in:light-dark(#2f8a5f,#7fd3a6);--s-bg:light-dark(#e2ecf5,#1f2a36);--s-in:light-dark(#2e6a9a,#8cc0eb);--j-bg:light-dark(#efe9f7,#2a2436);--j-in:light-dark(#6c4ab0,#c3a8f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:hidden}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;margin:0;line-height:1.15;color:var(--ink)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.r{color:#c0392b}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 24px;border-radius:999px;background:var(--acc);color:#fff;font:600 16px "Red Hat Text",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.pill:hover{filter:brightness(1.12)}.pill.ghost{background:transparent;color:var(--acc2);border:2px solid currentColor}
+.chip{display:inline-block;font:600 11px "Red Hat Text",sans-serif;letter-spacing:.04em;text-transform:uppercase;background:var(--soft);color:var(--mute);border-radius:999px;padding:4px 10px}
+.band{position:relative;background:var(--soft);clip-path:polygon(0 3vw,30% 0,62% 2.4vw,100% .6vw,100% calc(100% - 2.6vw),70% 100%,35% calc(100% - 1.4vw),0 100%);padding:calc(3vw + 40px) 0 calc(3vw + 40px)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.topnav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.topnav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 20px "Red Hat Display",sans-serif;margin-right:auto;white-space:nowrap}
+.logo .dots{display:grid;grid-template-columns:repeat(2,13px);gap:2px;font-size:13px;line-height:13px;text-align:center}
+.links{display:flex;gap:6px}.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:999px;white-space:nowrap}.links a:hover{background:var(--soft)}.links a.on{background:var(--soft);color:var(--acc2)}
+@media(max-width:760px){.topnav{backdrop-filter:none;background:var(--bg)}.links{position:fixed;bottom:0;left:0;right:0;justify-content:space-around;background:var(--bg);border-top:1px solid var(--rule);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}.links a{font-size:13px;padding:8px 6px}.topnav .pill{display:none}body{padding-bottom:64px}}
+</style>
+<header class="topnav"><div class="wrap">
+<a class="logo" href="#home"><span class="dots"><span class="r">♥</span><span class="r">♦</span><span>♣</span><span>♠</span></span>Four More Shots</a>
+<nav class="links" aria-label="Sections"><a href="#home" data-v="home">Home</a><a href="#deck" data-v="deck">The Deck</a><a href="#happening" data-v="happening">Happening</a><a href="#concept" data-v="concept">The Concept</a><a href="#library" data-v="library">The Library</a></nav>
+<a class="pill" href="#deck">Draw today's card</a>
+</div></header>
+
+<style>
+.hero{text-align:center;padding:56px 20px 0}
+.hero h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;max-width:17ch;margin:0 auto}
+.hero p{max-width:56ch;margin:16px auto 26px;color:var(--mute);font-size:19px}
+.homecast{display:flex;justify-content:center;align-items:flex-end;gap:0;margin:30px auto 0;max-width:980px}
+.homecast .hc{flex:1;max-width:220px;margin:0 -14px}.homecast .hc:nth-child(odd){transform:translateY(14px)}.homecast .por{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 14px rgba(0,0,0,.14))}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.feat h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin:10px 0 12px}.feat p{color:var(--mute);margin:0 0 22px;max-width:48ch}
+.feat .art{display:flex;justify-content:center;align-items:flex-end}.feat .art img{width:46%;max-width:230px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.14))}
+.feat.flip .art{order:-1}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}.feat.flip .art{order:0}}
+.homesec{padding-block:30px}
+.tag{display:inline-block;font:600 13px "Red Hat Text",sans-serif;border-radius:999px;padding:4px 12px;background:var(--bg);color:var(--acc2)}
+.suitrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}@media(max-width:760px){.suitrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.suitrow div{border-radius:18px;padding:18px;background:var(--fb)}.suitrow b{display:block;font:800 40px Georgia,serif;color:var(--fi);line-height:1}.suitrow h4{margin:8px 0 2px;color:var(--fi);font-size:20px}.suitrow p{margin:0;font-size:14px;color:var(--ink)}
+</style>
+<main>
+<section class="view" id="home">
+ <div class="hero wrap">
+  <h1>The four forces that quietly run every human life</h1>
+  <p>Belonging, money, knowledge and power. Most people are played by them without noticing. Learn to see the game, and surf it instead of drowning in it.</p>
+  <a class="pill" href="#deck">Draw today's card <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+  <div class="homecast" id="homecast"></div>
+ </div>
+ <div class="band" style="margin-top:-10px"><div class="wrap">
+  <div style="text-align:center"><span class="chip">The four suits</span><h2 style="font-size:clamp(28px,4vw,40px);font-weight:800;margin-top:10px">Every situation is a mix of four cards</h2></div>
+  <div class="suitrow">
+   <div style="--fb:var(--h-bg);--fi:var(--h-in)"><b>♥</b><h4>Association</h4><p>Who is included in whose world?</p></div>
+   <div style="--fb:var(--d-bg);--fi:var(--d-in)"><b>♦</b><h4>Allocation</h4><p>Who has what, and who gets it?</p></div>
+   <div style="--fb:var(--c-bg);--fi:var(--c-in)"><b>♣</b><h4>Expansion</h4><p>What new power is being created?</p></div>
+   <div style="--fb:var(--s-bg);--fi:var(--s-in)"><b>♠</b><h4>Determination</h4><p>Whose will gets its way?</p></div>
+  </div>
+ </div></div>
+ <div class="wrap homesec"><div class="feat"><div><span class="chip">The Deck</span><h2>One card a day, eleven characters</h2><p>Draw a face-down card and meet its character, from the Host to the Sovereign. Each one wears three masks, from the best of human nature to the worst, told through real stories from history.</p><a class="pill ghost" href="#deck">Open the deck</a></div><div class="art"><img src="chars/host.webp" alt=""><img src="chars/sovereign.webp" alt=""></div></div></div>
+ <div class="wrap homesec"><div class="feat flip"><div><span class="chip">Happening</span><h2>Good news you can use</h2><p>What's going on in India and Jaipur that's worth your time: events to go to, new rules that help you, and what's being built around you.</p><a class="pill ghost" href="#happening">See what's happening</a></div><div class="homenews" id="homenews"></div></div></div>
+ <div class="wrap homesec"><div class="feat"><div><span class="chip">The Concept</span><h2>The whole map in one place</h2><p>The interactive matrix of all ten combinations, the spectrum from constructive to destructive, and the character who plays each one.</p><a class="pill ghost" href="#concept">Explore the concept</a></div><div class="art"><img src="chars/strategist.webp" alt=""><img src="chars/trickster.webp" alt=""></div></div></div>
+ <div class="wrap homesec" style="padding-bottom:70px"><div class="feat flip"><div><span class="chip">The Library</span><h2>Reads to take with you</h2><p>Short pieces on how to use these forces in everyday life, starting with what you can consciously grow in each one.</p><a class="pill ghost" href="#library">Open the library</a></div><div class="art"><img src="chars/explorer.webp" alt=""><img src="chars/builder.webp" alt=""></div></div></div>
+</section>
+<style>
+.phead{text-align:center;padding-top:44px;padding-bottom:6px}.phead h1{font-size:clamp(34px,5vw,52px);font-weight:800;margin-top:10px}.phead p{color:var(--mute);margin:10px auto 0;max-width:58ch}
+.meta{font-size:14px;color:var(--mute);margin-top:6px}
+.table{padding-top:14px;padding-bottom:10px;text-align:center}
+.hint{font:700 24px "Red Hat Display",sans-serif;margin:10px 0 2px}.hint2{font-size:15px;color:var(--mute);margin:0}
+.timer{display:flex;flex-direction:column;align-items:center;margin:14px auto 0;width:min(260px,80%)}
+.tclock{display:flex;gap:10px;font-variant-numeric:tabular-nums}.tclock span{display:flex;flex-direction:column;align-items:center;background:var(--soft);border-radius:14px;padding:8px 12px;min-width:64px}
+.tclock b{font:800 30px "Red Hat Display",sans-serif;line-height:1}.tclock i{font-style:normal;font-size:11px;color:var(--mute);margin-top:4px}.tclock em{display:none}
+.ttrack{width:100%;height:6px;border-radius:6px;background:var(--rule);margin-top:12px;overflow:hidden}.tbar{height:100%;background:var(--acc);transition:width 1s linear}
+.tcap{margin:6px 0 0;font-size:12px;color:var(--mute)}
+.spread{position:relative;overflow-x:clip;overflow-y:visible;height:clamp(350px,46vw,440px);margin:18px auto 0;max-width:900px;perspective:1200px}
+.cw{position:absolute;top:150px;width:var(--cw);height:calc(var(--cw)*1.4);cursor:pointer;transition:left .35s,top .35s,transform .35s,filter .3s;border:0;padding:0;background:none;--cw:clamp(78px,12vw,124px)}
+.cw:hover:not([disabled]),.cw:focus-visible{translate:0 -14px}.cw:focus-visible{outline:3px solid var(--acc2);outline-offset:4px;border-radius:10px}
+.cw.dim{filter:saturate(.55)}.cw.dim .bk::after{content:"";position:absolute;inset:0;background:var(--bg);opacity:.72}
+.cw.lead{z-index:60!important;transform-origin:50% 0}.cw:not(.lead) .fr{visibility:hidden}
+.in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .45s}
+.f{position:absolute;inset:0;border-radius:9px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.25),0 6px 14px rgba(0,0,0,.12)}
+.bk{background:#fff;border:.5px solid #cfcac0}.bk svg{position:absolute;inset:0;width:100%;height:100%}
+.fr{background:#fff;color:#111;border:.5px solid #cfcac0;transform:rotateY(180deg)}.fr .r{color:#c0392b}
+.idx{position:absolute;display:flex;flex-direction:column;align-items:center;font-family:Georgia,serif;font-size:calc(var(--cw)*.15);line-height:1.05;z-index:2}
+.idx.tl{top:6%;left:7%}.idx.br{bottom:6%;right:7%;transform:rotate(180deg)}
+.idx .jk{writing-mode:vertical-rl;text-orientation:upright;font:800 calc(var(--cw)*.09) "Red Hat Display",sans-serif}
+.pip{position:absolute;inset:0;display:grid;place-items:center}.pip .por{width:92%;height:auto;max-height:78%;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.15))}
+.discard{text-align:center;font-size:14px;color:var(--mute);margin-top:6px;min-height:22px}.discard b{font-weight:600;color:var(--ink);margin:0 3px}
+.tools{text-align:center;margin-top:8px}
+</style>
+<section class="view" id="deck" hidden>
+ <div class="wrap phead"><span class="chip">The Deck</span><h1>Draw your card</h1><p>Eleven cards, eleven days, one of them a Joker. Each card you draw stays for 24 hours, then it's discarded.</p><p class="meta"><span id="date"></span> · <span id="day">Day 1 of 11</span></p></div>
+ <div class="wrap table">
+  <p class="hint" id="hint">Pick one card</p><p class="hint2" id="hint2"></p>
+  <div class="timer" id="timer" hidden><div class="tclock" role="timer" aria-label="Time left with this card"><span><b id="th">24</b><i>hours</i></span><span><b id="tm">00</b><i>minutes</i></span><span><b id="ts">00</b><i>seconds</i></span></div><div class="ttrack"><div class="tbar" id="tbar"></div></div><p class="tcap">left with this card</p></div>
+  <div class="spread" id="spread" aria-label="The deck"></div>
+  <div class="discard" id="discard"></div>
+  <div class="tools"><button class="pill ghost" id="reset" type="button">Reshuffle the deck</button></div>
+ </div>
+
+<style>
+#issue{display:none;margin-top:30px}
+.ihero{background:var(--fb);clip-path:polygon(0 2.4vw,40% 0,100% 1.6vw,100% 100%,0 100%);padding:calc(2.4vw + 36px) 0 36px}
+#issue[data-fam="♥"]{--fb:var(--h-bg);--fi:var(--h-in)}#issue[data-fam="♦"]{--fb:var(--d-bg);--fi:var(--d-in)}#issue[data-fam="♣"]{--fb:var(--c-bg);--fi:var(--c-in)}#issue[data-fam="♠"]{--fb:var(--s-bg);--fi:var(--s-in)}#issue[data-fam="J"]{--fb:var(--j-bg);--fi:var(--j-in)}
+.ihero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,340px);gap:30px;align-items:center}
+@media(max-width:760px){.ihero .wrap{grid-template-columns:minmax(0,1fr)}#bigSym{order:-1;max-width:240px;margin:0 auto}}
+.ihero .chip{background:color-mix(in srgb,var(--bg) 70%,transparent);margin:0 6px 6px 0}
+#names{font-size:clamp(44px,7vw,76px);font-weight:800;margin:8px 0 4px}
+#sub{font:400 30px Georgia,serif;color:var(--fi);margin:0;letter-spacing:2px}#sub span{display:block;letter-spacing:0;font:500 17px "Red Hat Text",sans-serif;color:var(--ink);margin-top:4px}
+#lede{font-size:18px;margin:16px 0 0;max-width:56ch}
+#bigSym .por{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 20px rgba(0,0,0,.18))}
+#strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}@media(max-width:560px){#strip{grid-template-columns:minmax(0,1fr)}}
+.mask{background:var(--bg);border-radius:14px;padding:12px 14px;border-top:5px solid var(--c)}.mask small{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--c)}.mask b{display:block;font:700 18px "Red Hat Display",sans-serif}.mask span{font-size:13px;color:var(--mute)}
+#body{padding-top:10px;padding-bottom:70px}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:44px 0 6px;flex-wrap:wrap}.sec h3{font-size:clamp(26px,3.4vw,34px);font-weight:800}.sec span{font-size:14px;color:var(--mute)}
+details.story{border:1px solid var(--rule);border-radius:18px;margin-top:14px;overflow:hidden;background:var(--bg)}
+details.story summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 18px;min-height:44px}
+details.story summary::-webkit-details-marker{display:none}details.story summary:focus-visible{outline:3px solid var(--acc2);outline-offset:-3px}
+.plate{position:relative;width:clamp(64px,10vw,86px);aspect-ratio:1;border-radius:16px;background:color-mix(in srgb,var(--c) 16%,var(--bg));display:grid;place-items:center;color:var(--c);font-size:clamp(28px,4vw,38px)}
+.yr{position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);font:700 12px "Red Hat Display",sans-serif;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.tag{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--c);margin:0 0 2px;background:none;padding:0}
+.story h4{font-size:clamp(21px,2.8vw,28px);font-weight:800}.where{font-size:14px;color:var(--mute);margin:4px 0 0}
+.tog{width:44px;height:44px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:22px;transition:transform .3s,background .3s}details[open] .tog{transform:rotate(45deg);background:var(--acc);color:#fff}
+.sbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);gap:clamp(20px,4vw,44px);padding:8px 24px 30px;border-top:1px solid var(--rule)}@media(max-width:780px){.sbody{grid-template-columns:minmax(0,1fr);padding:8px 16px 24px}}
+.beats h5{font:700 13px "Red Hat Text",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--c);margin:26px 0 6px}
+.beats p{margin:0;font-size:18px;line-height:1.75;max-width:66ch}.beats p+p{margin-top:16px}
+.side{align-self:start;position:sticky;top:84px;margin-top:22px}
+.feel{font:700 21px/1.35 "Red Hat Display",sans-serif;margin:0;padding:18px 20px;border-left:5px solid var(--c);background:var(--soft);border-radius:0 14px 14px 0}
+.shows{margin:16px 0 0;font-size:15px}.shows b{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin-bottom:4px}
+.wis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:14px}
+.wis blockquote{margin:0;padding:22px 24px;border-left:5px solid var(--fi,var(--acc));background:var(--fb,var(--soft));border-radius:0 18px 18px 0}
+.wis blockquote p{margin:0;font:700 clamp(20px,2.4vw,25px)/1.3 "Red Hat Display",sans-serif}.wis cite{display:block;font-style:normal;font-size:14px;color:var(--fi,var(--mute));margin-top:12px;font-weight:600}
+.lib{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:14px}
+.lb{border:1px solid var(--rule);border-radius:18px;padding:18px}.lt{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;background:var(--soft);color:var(--mute);padding:3px 10px;border-radius:999px}.lb h5{font-size:21px;margin:12px 0 6px}.lb p{margin:0;font-size:15px;color:var(--mute)}
+.srcs{font-size:13px;color:var(--mute);margin-top:34px;border-top:1px solid var(--rule);padding-top:12px}.srcs a{color:inherit}
+</style>
+ <div id="issue" aria-live="polite">
+  <div class="ihero"><div class="wrap"><div><div id="chips"></div><h2 id="names"></h2><p id="sub"></p><p id="lede"></p><div id="strip"></div></div><div id="bigSym"></div></div></div>
+  <div class="wrap" id="body"></div>
+ </div>
+</section>
+<style>
+.glance{background:var(--soft);border-radius:22px;padding:20px 24px;margin:26px 0 10px;columns:2 300px;column-gap:32px}
+.glance p{margin:0 0 10px;break-inside:avoid;font-size:15px;display:flex;gap:10px}.glance a{color:var(--ink);text-decoration:none;font-weight:500}.glance a:hover{color:var(--acc2)}
+.glance .g{font-family:Georgia,serif;min-width:34px}.glance .w{font-size:12px;color:var(--mute);margin-left:auto;white-space:nowrap}
+.gt{font:800 18px "Red Hat Display",sans-serif;margin:0 0 12px!important;column-span:all}
+.tag{align-self:flex-start;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--acc);background:#f6e7ea;border-radius:999px;padding:4px 10px}
+.shot details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);min-height:32px;display:flex;align-items:center}.shot details p{margin-top:6px}
+.homenews{display:flex;flex-direction:column;gap:12px}.hn{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border:1px solid var(--rule);border-radius:18px;background:var(--bg);color:var(--ink);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.05)}.hn:hover{border-color:var(--acc2)}.hn b{font:700 18px "Red Hat Display",sans-serif;line-height:1.25}
+.rowh{font-size:clamp(28px,4vw,38px);font-weight:800;margin:40px 0 16px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.shot{border:1px solid var(--rule);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--bg);scroll-margin-top:84px}
+.shot h3{font-size:22px;font-weight:800;line-height:1.2}.shot p{margin:0;font-size:15px}
+.who{font-size:13px!important;color:var(--mute)}.who b{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.guess{border-top:1px solid var(--rule);padding-top:12px}.gq{font-weight:600;font-size:14px!important;margin-bottom:8px!important}
+.gopts{display:flex;flex-direction:column;gap:6px}.gopt{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1.5px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);font:500 15px "Red Hat Text",sans-serif;cursor:pointer;text-align:left}.gopt:hover:not(:disabled){border-color:var(--acc2);color:var(--acc2)}
+.gopt .gs{font-family:Georgia,serif;min-width:30px}.gopt.right{background:#e1f1e8;color:#1f6b47;border-color:#33a474}.gopt.wrong{background:#fbe3dc;color:#8f3317;border-color:#d95d39}
+.gskip{margin-top:4px;background:none;border:0;color:var(--mute);text-decoration:underline;font:14px "Red Hat Text",sans-serif;cursor:pointer;min-height:44px}
+.shot .reveal{display:none;flex-direction:column;gap:10px}.shot.open .reveal{display:flex}.shot.open .gskip{display:none}
+.stop{display:flex;align-items:center;gap:12px}.mini{width:62px;flex:none}.mini .por{width:100%;height:auto;display:block}.scombo{font-size:13px;color:var(--mute)}.scombo b{color:var(--ink);font-size:16px;font-family:"Red Hat Display",sans-serif}
+.gres{font-weight:600}.gres.ok{color:var(--good)}.gres.no{color:var(--bad)}
+.line{position:relative;height:8px;display:flex;border-radius:8px;overflow:hidden;margin:6px 0 2px}.line span{flex:1}.line i{position:absolute;top:-4px;width:4px;height:16px;background:var(--ink);border-radius:2px}
+.lab{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.shot b{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.play{background:var(--soft);border-radius:14px;padding:12px 14px}
+.shot a{font-size:13px;color:var(--mute);margin-top:auto}
+</style>
+<section class="view" id="happening" hidden>
+ <div class="wrap phead"><span class="chip">Happening</span><h1>Good news you can use</h1><p id="sed"></p></div>
+ <div class="wrap" style="padding-bottom:70px"><div class="glance" id="glance"></div><div id="sgrid"></div></div>
+</section>
+
+<style>
+.lh{font-size:clamp(28px,4vw,38px);font-weight:800;margin:0 0 6px}.lhs{color:var(--mute);margin:0 0 20px;max-width:62ch}
+.libblock{padding-block:44px}
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sym4{border-radius:20px;padding:20px;background:var(--fb)}.sym4 .s{font:800 48px Georgia,serif;line-height:1;color:var(--fi)}.sym4 h4{font-size:24px;margin:8px 0 6px;color:var(--fi)}.sym4 p{margin:0;font-size:15px}
+.spec3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.spec3 div{border-radius:18px;background:var(--bg);padding:16px 18px;border-top:6px solid var(--c)}.spec3 b{font:800 20px "Red Hat Display",sans-serif;display:block}.spec3 p{margin:4px 0 0;font-size:15px}
+.mnote{font-size:14px;color:var(--mute);margin-top:14px}
+.mx{display:grid;grid-template-columns:minmax(260px,420px) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:420px){.stair .mc{font-size:10px;padding:6px 2px;letter-spacing:-.02em}.stair{gap:4px;grid-template-columns:24px repeat(4,minmax(0,1fr))}}@media(max-width:820px){.mx{grid-template-columns:minmax(0,1fr)}}
+.stair{display:grid;grid-template-columns:34px repeat(4,minmax(0,1fr));gap:6px}.stair .hd{font:22px Georgia,serif;display:grid;place-items:center}
+.mc{min-height:74px;border:1.5px solid var(--rule);border-radius:14px;background:var(--bg);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px 4px;font:600 12px "Red Hat Text",sans-serif;text-align:center}
+.mc .s{font:20px Georgia,serif;letter-spacing:1px}.mc{overflow:hidden;font-size:11.5px;letter-spacing:-.01em;hyphens:auto;word-break:break-word}.mc:hover{border-color:var(--acc2)}.mc.on{background:var(--acc);color:#fff;border-color:var(--acc)}.mc.on .r{color:#ffb3a7}
+.mc.l0{box-shadow:inset 0 -4px 0 var(--good)}.mc.l1{box-shadow:inset 0 -4px 0 var(--grey)}.mc.l2{box-shadow:inset 0 -4px 0 var(--bad)}
+.sbtns{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 0}.sbtns button{min-height:44px;padding:0 16px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);font:600 14px "Red Hat Text",sans-serif;cursor:pointer;border-radius:999px}.sbtns button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mdet{background:var(--bg);border:1px solid var(--rule);border-radius:22px;padding:22px}.mdet .s{font:48px Georgia,serif;line-height:1}.mdet h4{font-size:28px;margin:6px 0 2px}.mdet .mq{font-size:17px;color:var(--mute);margin:0 0 14px}
+.mlist{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;padding:0;list-style:none}.mlist li{padding:6px 12px;background:var(--soft);border-radius:999px;border-left:4px solid var(--c);font-size:14px}
+.wes{font-size:14px;color:var(--mute);border-top:1px solid var(--rule);padding-top:10px}.wes b{color:var(--ink);font-weight:600}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.cmp .mlist li{border-radius:10px}
+.prog{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.prog div{border-radius:18px;background:var(--soft);padding:16px 18px;border-top:6px solid var(--c)}.prog b{font:800 20px "Red Hat Display",sans-serif;display:block}.prog p{margin:4px 0 0}
+.dims{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px}.dims div{border-bottom:1px solid var(--rule);padding:10px 0;display:flex;gap:12px}.dims b{font-weight:600;min-width:110px}
+.specx{background:var(--soft);border-radius:20px;padding:14px 16px 16px;margin-top:14px}.specx .szones button{font-size:13px;min-height:40px}.specx .sdesc{font-size:14px;padding:12px 14px}.specx .sdesc b{font-size:17px}
+.sline input{-webkit-appearance:none;appearance:none;width:100%;height:14px;border-radius:14px;background:linear-gradient(90deg,var(--good) 0%,var(--good) 22%,var(--grey) 40%,var(--grey) 60%,var(--bad) 78%,var(--bad) 100%);outline:none;cursor:pointer;margin:14px 0}
+.sline input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:#fff;border:4px solid var(--ink);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.sline input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--ink)}
+.szones{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px}.szones button{background:none;border:0;font:600 15px "Red Hat Text",sans-serif;color:var(--mute);cursor:pointer;min-height:44px;border-radius:12px}.szones button:nth-child(2){text-align:center}.szones button:first-child{text-align:left}.szones button:last-child{text-align:right}.szones button.on{color:var(--ink)}.szones button.on::before{content:"● ";color:var(--c)}
+.sdesc{margin-top:10px;background:var(--bg);border-radius:16px;padding:16px 18px;border-left:6px solid var(--c);font-size:16px}.sdesc b{font:800 22px "Red Hat Display",sans-serif;display:block;margin-bottom:4px}
+.cellchar{margin-top:28px;border-radius:26px;background:var(--fb);display:grid;grid-template-columns:minmax(160px,260px) minmax(0,1fr);gap:28px;align-items:center;padding:28px}
+@media(max-width:700px){.cellchar{grid-template-columns:minmax(0,1fr);text-align:center}.cellchar .ccimg{margin:0 auto}}
+.cellchar[data-fam="♥"]{--fb:var(--h-bg);--fi:var(--h-in)}.cellchar[data-fam="♦"]{--fb:var(--d-bg);--fi:var(--d-in)}.cellchar[data-fam="♣"]{--fb:var(--c-bg);--fi:var(--c-in)}.cellchar[data-fam="♠"]{--fb:var(--s-bg);--fi:var(--s-in)}.cellchar[data-fam="J"]{--fb:var(--j-bg);--fi:var(--j-in)}
+.ccimg{width:100%;max-width:240px}.ccimg .por{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 14px rgba(0,0,0,.15))}
+.cellchar .k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--fi)}.cellchar h3{font-size:clamp(32px,4vw,46px);font-weight:800;color:var(--fi);margin:4px 0 8px}.cellchar .ci{font-size:17px;margin:0 0 14px}
+.ccm{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}.ccm div{background:var(--bg);border-radius:14px;padding:10px 12px;border-top:5px solid var(--c);text-align:left}.ccm small{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c)}.ccm b{font-size:16px}
+.cellchar blockquote{margin:0;background:var(--bg);border-left:5px solid var(--fi);border-radius:0 14px 14px 0;padding:12px 16px;font-size:16px;font-style:italic;text-align:left}
+.famband{padding:calc(2vw + 30px) 0;background:var(--fb);clip-path:polygon(0 1.6vw,45% 0,100% 1.2vw,100% 100%,0 100%);margin-top:-1px}
+.famband[data-fam="♥"]{--fb:var(--h-bg);--fi:var(--h-in)}.famband[data-fam="♦"]{--fb:var(--d-bg);--fi:var(--d-in)}.famband[data-fam="♣"]{--fb:var(--c-bg);--fi:var(--c-in)}.famband[data-fam="♠"]{--fb:var(--s-bg);--fi:var(--s-in)}.famband[data-fam="J"]{--fb:var(--j-bg);--fi:var(--j-in)}
+.famh{font-size:clamp(34px,5vw,56px);font-weight:800;color:var(--fi);text-align:center}.famq{text-align:center;margin:4px 0 24px;color:var(--ink)}
+.castg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),300px));justify-content:center;gap:26px}
+.ch{text-align:center}.chimg{width:min(220px,80%);margin:0 auto}.chimg .por{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 12px rgba(0,0,0,.14))}
+.ch h4{font-size:26px;font-weight:800;color:var(--fi);margin-top:10px}.ch .su{font-weight:600;margin:2px 0 8px;font-size:14px}.chin{font-size:15px;margin:0 0 10px}
+.ch .ms{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ch .ms span{font-size:12px;font-weight:600;background:var(--bg);border-radius:999px;padding:4px 10px;border-bottom:3px solid var(--c)}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.pc{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;border:1px solid var(--rule);background:var(--bg);text-decoration:none;color:var(--ink);cursor:pointer;text-align:left;padding:0;font:inherit}
+.pc .pcart{background:var(--d-bg);display:flex;justify-content:center;gap:0;padding:20px 10px 0;height:190px;overflow:hidden}.pc .pcart img{height:200px;width:auto;margin:0 -14px}
+.pc .pcb{padding:18px 22px 22px}.pc h3{font-size:24px;font-weight:800;line-height:1.2;margin:8px 0}.pc p{margin:0;color:var(--mute)}.pc:hover{border-color:var(--acc2)}
+.pc.soon{opacity:.75;cursor:default}.pc.soon .pcart{background:var(--soft);align-items:center;color:var(--mute);font:600 16px "Red Hat Text",sans-serif}
+.post .back{background:none;border:0;color:var(--acc);font:600 15px "Red Hat Text",sans-serif;cursor:pointer;min-height:44px;padding:0}
+.post h2{font-size:clamp(34px,5vw,54px);font-weight:800;line-height:1.08;margin:10px 0 12px;max-width:20ch}.post .lede{font-size:19px;color:var(--mute);max-width:62ch;margin:0 0 30px}
+.grow{display:flex;flex-direction:column;gap:14px}
+.gr{border-radius:22px;background:var(--fb);overflow:hidden}.gr summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:76px minmax(0,1fr) 40px;gap:16px;align-items:center;padding:14px 20px}
+.gr summary::-webkit-details-marker{display:none}.gr .gi{width:76px}.gr .gi .por{width:100%;height:auto;display:block}
+.gr .gs{font:24px Georgia,serif;letter-spacing:2px}.gr h4{font-size:20px;font-weight:800;color:var(--fi);margin:2px 0}.gr .gl{font-size:14px;color:var(--ink)}
+.gr .gx{width:40px;height:40px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:22px;color:var(--fi)}.gr[open] .gx{transform:rotate(45deg)}
+.gr .gchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.gr .gchips span{font-size:12px;font-weight:600;background:var(--bg);border-radius:999px;padding:4px 10px}
+.gitems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;padding:0 20px 20px}
+.git{background:var(--bg);border-radius:16px;padding:16px 18px}.git h5{font-size:18px;font-weight:800;margin:0 0 4px}.git p{margin:0 0 8px;font-size:15px}.git p:last-child{margin:0}
+.git .t,.git .sp{font-size:14px}.git .t b,.git .sp b{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--fi)}
+.gr[data-fam="♥"]{--fb:var(--h-bg);--fi:var(--h-in)}.gr[data-fam="♦"]{--fb:var(--d-bg);--fi:var(--d-in)}.gr[data-fam="♣"]{--fb:var(--c-bg);--fi:var(--c-in)}.gr[data-fam="♠"]{--fb:var(--s-bg);--fi:var(--s-in)}
+.devgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(260px,31%)),1fr));gap:14px;margin-bottom:10px}
+.devgrid .git{border:1px solid var(--rule)}
+.hacks3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.hk{background:var(--fb,var(--soft));border-radius:20px;padding:20px 22px;position:relative}.hk .hn3{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--bg);font:800 16px "Red Hat Display",sans-serif;color:var(--fi,var(--ink));margin-bottom:10px}
+.hk h5{font-size:24px;font-weight:800;margin:0 0 12px;line-height:1.25;color:var(--fi,var(--ink))}.hk{padding:26px 28px}.hk p{margin:0 0 12px;font-size:16px}.hu{display:flex;flex-wrap:wrap;gap:6px}.hu span{font-size:12px;font-weight:600;background:var(--bg);border-radius:999px;padding:4px 10px;color:var(--mute)}
+.hmore{font-size:14px;color:var(--mute);margin-top:10px}.hmore a{color:var(--acc)}
+.plate{overflow:hidden}.plate .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.plate .yr{z-index:1}
+.sfig{margin:0;padding:0 22px}.sfig img{width:100%;max-height:420px;object-fit:cover;border-radius:18px;display:block}.sfig figcaption{font-size:12px;color:var(--mute);margin-top:6px}.sfig a{color:var(--mute)}
+.nimg{margin:-20px -20px 4px;position:relative}.nimg img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:20px 20px 0 0}.nimg figcaption{position:absolute;right:8px;bottom:6px;font-size:10px;background:rgba(0,0,0,.45);border-radius:6px;padding:2px 6px}.nimg a{color:#fff;text-decoration:none}
+footer{border-top:1px solid var(--rule);padding:30px 0 40px;color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="view" id="concept" hidden>
+ <div class="wrap phead"><span class="chip">The Concept</span><h1>The whole map</h1><p>Ten combinations, one spectrum, eleven characters. Tap a cell, slide along the line, and meet who plays it.</p></div>
+ <div class="wrap libblock" style="padding-top:10px"><h2 class="lh">The matrix</h2><p class="lhs">Tap any cell, then slide along the spectrum under it to see that cell turn from constructive to destructive.</p>
+  <div class="mx"><div><div class="stair" id="stair"></div><div class="specx"><div class="sline"><input type="range" id="slider" min="0" max="100" value="12" aria-label="Position on the spectrum"></div><div class="szones" id="szones"></div><div class="sdesc" id="sdesc"></div></div><div class="sbtns"><button type="button" id="wildb">★ The wild card</button><button type="button" id="cmpb">Compare all three</button><button type="button" id="mreset">Reset</button></div></div><div class="mdet" id="mdet"></div></div>
+  <div class="cellchar" id="cellchar"></div>
+  <p class="mnote">Exploratory, not fixed. Other cards may become significant depending on the circumstances.</p></div>
+ <div class="band"><div class="wrap"><h2 class="lh">One cell, three lives</h2><p class="lhs">Take ♦♠. The symbols don't change. What changes is the relationship between the people involved: their consent, their dependency and the consequences. It isn't a ladder where one step leads to the next.</p>
+  <div class="prog"><div style="--c:var(--good);background:var(--bg)"><b>Financial independence</b><p>My resources allow me to determine my life.</p></div><div style="--c:var(--grey);background:var(--bg)"><b>Economic leverage</b><p>My resources affect the choices available to others.</p></div><div style="--c:var(--bad);background:var(--bg)"><b>Economic subjugation</b><p>My control over resources severely restricts another person's freedom.</p></div></div></div></div>
+ <div class="wrap libblock"><h2 class="lh">How to read any situation</h2><p class="lhs">Six questions to ask whenever you see one of these forces at work.</p><div class="dims" id="dims"></div><p class="mnote">The spectrum simplifies reality. One interaction can help one person and seriously harm another, so it may need to be read separately for each person involved.</p></div>
+</section>
+<section class="view" id="library" hidden>
+ <div class="wrap phead"><span class="chip">The Library</span><h1>Reads to take with you</h1><p>Short pieces on living with the four forces on purpose.</p></div>
+ <div class="wrap" style="padding-top:10px;padding-bottom:70px"><div class="posts" id="posts"></div><article class="post" id="post-grow" hidden></article></div>
+</section>
+</main>
+<footer><div class="wrap">Four More Shots · Because it's human nature to ask for more.</div></footer>
+<script src="matrix.js"></script><script src="chars.js"></script><script src="long.js"></script><script src="deck.js"></script><script src="grow.js"></script><script src="media.js"></script>
+<script>
+{
+const D=window.DECK,KEYS=Object.keys(D);
+const FAM=k=>k==="JOKER"?"J":[...k].pop();
+const COL=["var(--good)","var(--grey)","var(--bad)","var(--wild)"],LV=["Constructive","Grey","Destructive","Wild"];
+const KEY="fms-deck-v2";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const red=c=>c==="♥"||c==="♦";
+const sym=k=>k==="JOKER"?"★":[...k].map(c=>red(c)?'<span class="r">'+c+'</span>':c).join("");
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+const save=s=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fresh=()=>({order:shuffle(KEYS),drawn:[]});
+let S=load();
+if(!S||!S.order||S.order.length!==KEYS.length||(S.drawn.length>=KEYS.length&&!drawnToday()))S=fresh();
+save(S);
+const $=id=>document.getElementById(id);
+$("date").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+
+const petals=[...Array(8)].map((_,i)=>'<ellipse cx="50" cy="60.5" rx="3.2" ry="8" transform="rotate('+(i*45)+' 50 70)"/>').join("");
+const petals2=[...Array(8)].map((_,i)=>'<ellipse cx="50" cy="63" rx="2" ry="5" transform="rotate('+(i*45+22.5)+' 50 70)"/>').join("");
+const curl=(x,y,r)=>'<g transform="translate('+x+' '+y+') rotate('+r+')"><path d="M0,0 C6,0 10,4 10,10 M0,0 C0,6 4,10 10,10 M3,3 C5,1 8,2 8,5" fill="none" stroke="#d9b45a" stroke-width=".7"/><path d="M0,0 L4,4" stroke="#d9b45a" stroke-width=".7"/></g>';
+const BACK='<svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="bkp" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#5e1020"/><path d="M3.5,0 L7,3.5 L3.5,7 L0,3.5Z" fill="none" stroke="#b8923f" stroke-width=".35"/><path d="M3.5,2.4 L4.6,3.5 L3.5,4.6 L2.4,3.5Z" fill="#7a1a2c"/></pattern><radialGradient id="bkg" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>'+
+'<rect x="6" y="6" width="88" height="128" rx="3" fill="url(#bkp)"/><rect x="6" y="6" width="88" height="128" rx="3" fill="url(#bkg)"/>'+
+'<rect x="8.5" y="8.5" width="83" height="123" rx="2" fill="none" stroke="#d9b45a" stroke-width=".9"/><rect x="10.5" y="10.5" width="79" height="119" rx="1.5" fill="none" stroke="#d9b45a" stroke-width=".35"/>'+
+curl(12,12,0)+curl(88,12,90)+curl(88,128,180)+curl(12,128,270)+
+'<ellipse cx="50" cy="70" rx="27" ry="37" fill="#5e1020" stroke="#d9b45a" stroke-width="1.1"/><ellipse cx="50" cy="70" rx="24" ry="34" fill="none" stroke="#d9b45a" stroke-width=".35" stroke-dasharray="1.2 1"/>'+
+'<path d="M50,38 L53,43 L50,48 L47,43Z M50,92 L53,97 L50,102 L47,97Z" fill="#d9b45a"/>'+
+'<g fill="#b8923f" opacity=".9">'+petals+'</g><g fill="#e8c873">'+petals2+'</g>'+
+'<circle cx="50" cy="70" r="6.5" fill="#5e1020" stroke="#e8c873" stroke-width=".9"/><path d="M50,65.2 L51.4,68.6 L55,68.8 L52.2,71 L53.1,74.5 L50,72.5 L46.9,74.5 L47.8,71 L45,68.8 L48.6,68.6Z" fill="#e8c873"/></svg>';
+
+function face(k){
+  const st=k==="JOKER"?'<span class="jk">JOKER</span>':[...k].map(c=>'<span class="'+(red(c)?"r":"")+'">'+c+'</span>').join("");
+  return '<div class="idx tl">'+st+'</div><div class="pip">'+portrait(k)+'</div><div class="idx br">'+st+'</div>';
+}
+const DAY=864e5;
+const startOf=x=>x.t||new Date(x.d.split("-").map(Number).reduce((a,v,i)=>(i==0?a.setFullYear(v):i==1?a.setMonth(v-1):a.setDate(v),a),new Date(new Date().setHours(0,0,0,0)))).getTime();
+function drawnToday(){const l=S.drawn[S.drawn.length-1];return l&&Date.now()-startOf(l)<DAY?l.k:null}
+let tick=null;
+function timer(){const l=S.drawn[S.drawn.length-1],el=$("timer");if(!drawnToday()){el.hidden=true;clearInterval(tick);return}
+ el.hidden=false;const end=startOf(l)+DAY;
+ const up=()=>{const ms=Math.max(0,end-Date.now());if(!ms){clearInterval(tick);render();return}
+  const s=Math.floor(ms/1e3),p=n=>String(n).padStart(2,"0");
+  $("th").textContent=p(Math.floor(s/3600));$("tm").textContent=p(Math.floor(s%3600/60));$("ts").textContent=p(s%60);
+  $("tbar").style.width=(ms/DAY*100).toFixed(2)+"%"};
+ clearInterval(tick);up();tick=setInterval(up,1000)}
+
+function layout(){
+  const sp=$("spread"),W=sp.clientWidth||900,cw=sp.querySelector(".cw")?.offsetWidth||110;
+  const cards=[...sp.querySelectorAll(".cw")],n=cards.length;
+  const base=Math.round(cw*1.4*0.95);const step=n>1?Math.min(cw*.72,(W-cw)/(n-1)):0,start=(W-(cw+step*(n-1)))/2;
+  cards.forEach((c,i)=>{if(c.classList.contains("lead")){c.style.left=(W-cw)/2+"px";c.style.top="0px";c.style.transform="rotate(0) scale(1.4)";return}
+    c.style.left=(start+i*step)+"px";c.style.top=(base+Math.abs(i-(n-1)/2)*4)+"px";c.style.transform="rotate("+((i-(n-1)/2)*2.4)+"deg)";c.style.zIndex=i});
+}
+
+function render(){
+  const sp=$("spread"),tk=drawnToday();
+  const left=S.order.filter(k=>!S.drawn.some(x=>x.k===k));
+  const show=tk?left.concat([tk]):left;
+  $("day").textContent="Day "+Math.min(S.drawn.length+(tk?0:1),KEYS.length)+" of "+KEYS.length;
+  sp.innerHTML=show.map((k,i)=>'<button class="cw'+(tk?(k===tk?" lead":" dim"):"")+'" type="button" data-k="'+k+'" aria-label="'+(k===tk?"Today’s card":"Face-down card")+'"'+(tk?" disabled":"")+'><div class="in"'+(k===tk?' style="transform:rotateY(180deg)"':"")+'><div class="f bk">'+BACK+'</div><div class="f fr">'+face(k)+'</div></div></button>').join("");
+  layout();timer();
+  const prev=S.drawn.filter(x=>x.k!==tk);
+  $("discard").innerHTML=prev.length?"Discarded: "+prev.map(x=>"<b>"+sym(x.k)+"</b>").join(""):"";
+  if(tk){$("hint").textContent=tk==="JOKER"?"You drew the Joker.":"Today’s card";
+    $("hint2").textContent=left.length?"When the clock runs out, this card is discarded and you draw from the "+left.length+" left.":"That was the last card. A freshly researched deck arrives when the clock runs out.";openIssue(tk)}
+  else{$("hint").textContent=left.length===1?"Last day. The final card picks itself.":"Pick one card. It stays with you for the day.";
+    $("hint2").textContent="Tap any card to turn it over.";
+    $("issue").style.display="none";
+    sp.querySelectorAll(".cw").forEach(b=>b.onclick=()=>pick(b))}
+}
+
+function pick(b){
+  const k=b.dataset.k;S.drawn.push({k,d:today(),t:Date.now()});save(S);
+  const sp=$("spread");sp.querySelectorAll(".cw").forEach(c=>{c.disabled=true;if(c!==b)c.classList.add("dim")});
+  b.classList.add("lead");layout();
+  setTimeout(()=>b.querySelector(".in").style.transform="rotateY(180deg)",250);
+  setTimeout(()=>{render();$("issue").scrollIntoView({behavior:"smooth",block:"start"})},750);
+}
+
+const PLATE='';
+
+function openIssue(k){
+  const c=D[k],C=CHARS[k],L=(window.LONG||{})[k];$("issue").style.display="block";
+  const fam=FAM(k);$("issue").dataset.fam=fam;
+  $("bigSym").innerHTML=portrait(k);
+  $("chips").innerHTML=(k==="JOKER"?["Wild card","All four suits"]:[MATRIX.cells[k].comp].concat(c.names)).map(x=>'<span class="chip">'+esc(x)+'</span>').join("");
+  $("names").textContent=C.name;
+  $("sub").innerHTML=(k==="JOKER"?"♥ ♦ ♣ ♠":sym(k))+' <span>'+esc(k==="JOKER"?"The Joker":MATRIX.cells[k].q)+'</span>';
+  $("strip").innerHTML=C.masks.length===1?'':C.masks.map((m,i)=>'<div class="mask" style="--c:'+COL[i]+'"><small>'+["Constructive","Grey","Destructive"][i]+'</small><b>'+esc(m)+'</b><span>'+esc(c.names[i])+'</span></div>').join("");
+  $("lede").textContent=C.intro;
+  const beats=s=>'<h5>The players</h5><p class="first">'+esc(s.players)+'</p><h5>The groundwork</h5><p>'+esc(s.ground)+'</p><h5>The move</h5><p>'+esc(s.move)+'</p><h5>How it played out</h5><p>'+esc(s.out)+'</p>';
+  const longB=secs=>secs.map((x,j)=>'<h5>'+esc(x.h)+'</h5>'+x.p.map((p,q)=>'<p'+(j===0&&q===0?' class="first"':'')+'>'+esc(p)+'</p>').join("")).join("");
+  const mins=secs=>Math.max(1,Math.round(secs.reduce((a,x)=>a+x.p.join(" ").split(/\s+/).length,0)/220));
+  $("body").innerHTML=
+  '<div class="sec"><h3>'+(c.joker?"The wild story":"The three masks of "+esc(C.name))+'</h3><span>'+(c.joker?"Every suit in play, no place on the line":"Tap a mask to read its story")+'</span></div>'+
+  c.stories.map((s,si)=>{const cc=COL[s.lvl];const im=(window.MEDIA[k]||[])[si];const fam2=FAM(k);const lg=L&&L[si];const tag=s.lvl===3?"Wild · "+s.suits:C.masks[s.lvl]+" · "+c.names[s.lvl];
+  return '<details class="story" style="--c:'+cc+'"><summary><div class="plate"><i class="ti ti-'+s.icon+'" aria-hidden="true"></i>'+(im?'<img class="pimg" src="'+im.src+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<span class="yr">'+esc(s.year)+'</span></div><div><p class="tag">'+esc(tag)+'</p><h4>'+esc(s.title)+'</h4><p class="where">'+esc(s.where)+(lg?' · '+mins(lg)+' min read':'')+'</p></div><span class="tog" aria-hidden="true">+</span></summary>'+
+  (im?'<figure class="sfig"><img src="'+im.src+'" alt="'+esc(im.cap)+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>'+esc(im.cap)+' · Photo: <a href="'+im.link+'" target="_blank" rel="noopener">'+esc(im.by)+'</a></figcaption></figure>':'')+'<div class="sbody"><div class="beats">'+(lg?longB(lg):beats(s))+'</div>'+
+  '<aside class="side"><p class="feel">'+esc(s.feel)+'</p><p class="shows"><b>What it shows</b>'+esc(s.shows)+'</p></aside></div></details>'}).join("")+
+  (window.GHACK[k]?'<div class="sec"><h3>Something to sit with</h3><span>From '+esc(C.name)+'</span></div><div class="hacks3">'+window.GHACK[k].map(h=>'<div class="hk"><h5>'+esc(h[0])+'</h5><p>'+esc(h[1])+'</p><div class="hu">'+h[2].map(u=>'<span>'+esc(u)+'</span>').join("")+'</div></div>').join("")+'</div>':'')+
+  '<div class="sec"><h3>Words of wisdom</h3><span>From '+esc(C.name)+'</span></div><div class="wis">'+C.wisdom.map(w=>'<blockquote><p>'+esc(w)+'</p><cite>'+esc(C.name)+'</cite></blockquote>').join("")+'</div>'+
+  '<div class="sec"><h3>Go deeper</h3><span>Books, films and moments with '+esc(C.name)+'</span></div><div class="lib">'+C.library.map(x=>'<div class="lb"><span class="lt">'+esc(x[0])+'</span><h5>'+esc(x[1])+'</h5><p>'+esc(x[2])+'</p></div>').join("")+'</div>'+
+  '<div class="srcs">Sources: '+c.sources.map(s=>'<a href="'+s[1]+'">'+esc(s[0])+'</a>').join(" · ")+'</div>';
+}
+
+const SH=window.SHOTS;
+$("sed").textContent="Good news from India and Jaipur that you can use: things to go to, rules that help you, and what's being built around you. Updated "+SH.edition+".";
+let gi=0;SH.rows.forEach(r=>r.items.forEach(x=>x.i=gi++));
+const card=x=>'<article class="shot" id="h'+x.i+'">'+(x.img?'<figure class="nimg"><img src="'+x.img.src+'" alt="" loading="lazy" onerror="this.parentNode.remove()"><figcaption><a href="'+x.img.link+'" target="_blank" rel="noopener">Photo: '+esc(x.img.by)+'</a></figcaption></figure>':'')+'<span class="tag">'+esc(x.tag)+'</span><h3>'+esc(x.head)+'</h3><p class="teaser">'+esc(x.teaser)+'</p><details><summary>Read more</summary><p>'+esc(x.what)+'</p></details><p class="play"><b>What you can do</b>'+esc(x.act)+'</p><a href="'+x.src[1]+'" target="_blank" rel="noopener">Source: '+esc(x.src[0])+'</a></article>';
+$("glance").innerHTML='<p class="gt">At a glance</p>'+SH.rows.map(r=>r.items.map(x=>'<p><a href="#happening" data-go="h'+x.i+'">'+esc(x.head)+'</a><span class="w">'+esc(r.name)+'</span></p>').join("")).join("");
+$("sgrid").innerHTML=SH.rows.map(r=>'<h3 class="rowh"><span>'+esc(r.name)+'</span></h3><div class="sgrid">'+r.items.map(card).join("")+'</div>').join("");
+$("glance").addEventListener("click",e=>{const a=e.target.closest("a[data-go]");if(!a)return;e.preventDefault();document.getElementById(a.dataset.go).scrollIntoView({behavior:"smooth",block:"start"})});
+$("homenews").innerHTML=SH.rows.map(r=>r.items[0]).concat([SH.rows[0].items[1]]).map(x=>'<a class="hn" href="#happening"><span class="tag">'+esc(x.tag)+'</span><b>'+esc(x.head)+'</b></a>').join("");
+
+{const M=window.MATRIX;
+$("dims").innerHTML=M.dims.map(d=>'<div><b>'+d[0]+'</b><span>'+esc(d[1])+'</span></div>').join("");
+const SN=["Constructive","Context-dependent","Destructive"],POS=[12,50,88];
+const rows=["♥","♦","♣","♠"],grid=[["♥"],["♥♦","♦"],["♥♣","♦♣","♣"],["♥♠","♦♠","♣♠","♠"]];
+let lv=0,cell="♠",cmp=false;
+function spec(){$("szones").innerHTML=SN.map((x,i)=>'<button type="button" data-l="'+i+'" style="--c:'+COL[i]+'" class="'+(i===lv?"on":"")+'">'+x+'</button>').join("");
+ const sd=$("sdesc");sd.style.setProperty("--c",COL[lv]);sd.innerHTML='<b>'+SN[lv]+'</b>'+esc(M.spectrum[lv][1])}
+function setLv(l,move){lv=l;cmp=false;if(move)$("slider").value=POS[l];spec();draw()}
+$("slider").addEventListener("input",e=>{const v=+e.target.value,l=v<34?0:v<67?1:2;if(l!==lv){lv=l;cmp=false;spec();draw()}});
+$("szones").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setLv(+b.dataset.l,true)});
+function charCard(k){const C=CHARS[k],el=$("cellchar");el.dataset.fam=FAM(k);
+ const f=k==="JOKER"?null:M.cells[k].f;
+ el.innerHTML='<div class="ccimg">'+portrait(k)+'</div><div><span class="k">'+(k==="JOKER"?"★ The wild card":"Plays "+sym(k))+'</span><h3>'+esc(C.name)+'</h3><p class="ci">'+esc(C.intro)+'</p>'+
+ (C.masks.length>1?'<div class="ccm">'+C.masks.map((m,i)=>'<div style="--c:'+COL[i]+'"><small>'+SN[i]+(f?' · '+esc(f[i][0]):'')+'</small><b>'+esc(m)+'</b></div>').join("")+'</div>':'')+
+ '<blockquote>'+esc(C.wisdom[0])+'</blockquote></div>'}
+function draw(){
+ $("stair").innerHTML='<span></span>'+rows.map(r=>'<span class="hd">'+sym(r)+'</span>').join("")+grid.map((row,i)=>'<span class="hd">'+sym(rows[i])+'</span>'+[0,1,2,3].map(j=>{const k=row[j];return k?'<button type="button" class="mc l'+lv+(k===cell?" on":"")+'" data-k="'+k+'"><span class="s">'+sym(k)+'</span>'+esc(M.cells[k].f[lv][0])+'</button>':'<span></span>'}).join("")).join("");
+ $("wildb").classList.toggle("on",cell==="JOKER");$("cmpb").classList.toggle("on",cmp);
+ if(cell==="JOKER"){$("mdet").innerHTML='<span class="s">★</span><p class="mq" style="margin-top:8px">All four forces at once, used to break the rules everyone else plays by.</p><p style="margin:0">The wild card has no fixed cell. It turns up wherever someone flips the board: a rebel, a con artist, an outsider who wins by not playing the expected game.</p>';charCard("JOKER");return}
+ const c=M.cells[cell];
+ const list=i=>'<ul class="mlist" style="--c:'+COL[i]+'">'+c.f[i][1].map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>';
+ $("mdet").innerHTML='<span class="s">'+sym(cell)+'</span><p class="mq" style="margin-top:8px">'+esc(c.q)+'</p>'+(cmp?'<div class="cmp">'+[0,1,2].map(i=>'<div><p style="margin:0;font-weight:700;color:'+COL[i]+'">'+esc(c.f[i][0])+'</p>'+list(i)+'</div>').join("")+'</div>':'<p style="margin:0;font-weight:700;font-size:20px;color:'+COL[lv]+'">'+esc(c.f[lv][0])+'</p><p style="margin:2px 0 0;font-size:13px;color:var(--mute)">'+SN[lv]+'</p>'+list(lv));
+ charCard(cell)}
+$("stair").addEventListener("click",e=>{const b=e.target.closest(".mc");if(b){cell=b.dataset.k;draw()}});
+$("wildb").onclick=()=>{cell="JOKER";cmp=false;draw()};
+$("cmpb").onclick=()=>{if(cell==="JOKER")cell="♠";cmp=!cmp;draw()};
+$("mreset").onclick=()=>{cell="♠";setLv(0,true)};
+$("reset").onclick=()=>{clearInterval(tick);S=fresh();save(S);$("issue").style.display="none";render();$("deck").scrollIntoView({behavior:"smooth"})};
+spec();draw();
+}
+const gitem=x=>'<div class="git"><h5>'+esc(x[0])+'</h5><p>'+esc(x[1])+'</p><p class="t"><b>Try this</b>'+esc(x[2])+'</p><p class="sp"><b>Spot it</b>'+esc(x[3])+'</p></div>';
+{const ORDER=["♥","♥♦","♦","♥♣","♦♣","♣","♥♠","♦♠","♣♠","♠"];
+$("posts").innerHTML='<button type="button" class="pc" data-post="grow"><div class="pcart"><img src="chars/host.webp" alt=""><img src="chars/builder.webp" alt=""><img src="chars/sovereign.webp" alt=""></div><div class="pcb"><span class="chip">Guide</span><h3>Things you can consciously explore and develop</h3><p>Ten combinations, sixty abilities you can grow on purpose, each with something to try and something to spot in daily life.</p></div></button>'+
+ '<div class="pc soon"><div class="pcart">More reads coming soon</div><div class="pcb"><h3>Next in the library</h3><p>New pieces will appear here.</p></div></div>';
+$("post-grow").innerHTML='<button type="button" class="back">← All reads</button><span class="chip" style="display:inline-block;margin-left:10px">Guide</span><h2>Things you can consciously explore and develop</h2><p class="lede">Each combination of the four forces points to abilities you can work on, on purpose. Open any row to see what each one means, one small thing to try, and where you can spot it around you.</p><div class="grow">'+
+ ORDER.map(k=>{const G=window.GROW[k],C=CHARS[k];return '<details class="gr" data-fam="'+FAM(k)+'"><summary><span class="gi">'+portrait(k)+'</span><span><span class="gs">'+sym(k)+'</span><h4>'+esc(C.name)+'</h4><span class="gl">'+esc(G.line)+'</span><span class="gchips">'+G.items.map(x=>'<span>'+esc(x[0])+'</span>').join("")+'</span></span><span class="gx">+</span></summary><div class="gitems">'+G.items.map(gitem).join("")+'</div></details>'}).join("")+'</div>';
+const showPost=p=>{$("posts").hidden=!!p;$("post-grow").hidden=p!=="grow";window.scrollTo(0,0)};
+$("posts").addEventListener("click",e=>{const b=e.target.closest("[data-post]");if(b)showPost(b.dataset.post)});
+$("post-grow").addEventListener("click",e=>{if(e.target.closest(".back"))showPost(null)});
+}
+const VIEWS=["home","deck","happening","concept","library"];
+function route(){let v=(location.hash||"#home").slice(1);if(!VIEWS.includes(v))v="home";document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!==v);document.querySelectorAll(".topnav a[data-v]").forEach(a=>a.classList.toggle("on",a.dataset.v===v));window.scrollTo(0,0);if(v==="deck")layout()}
+addEventListener("hashchange",route);route();
+$("homecast").innerHTML=["♥","♦♣","♠","♥♠","JOKER"].map(k=>'<div class="hc">'+portrait(k)+'</div>').join("");
+()=>{S=fresh();save(S);render();window.scrollTo({top:0,behavior:"smooth"})};
+const ro=new ResizeObserver(()=>layout());ro.observe($("spread"));
+render();
+}
+</script>
+</body>
+</html>
