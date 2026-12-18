@@ -2,16 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
 <title>Four More Shots</title>
 <meta name="claude:search" content="A friendly, colourful learning site about the four forces of human life, shown as a deck of playing cards. Draw one of eleven illustrated character cards each day to open its stories, words of wisdom and reading list; play guess-the-card with real news from India and Jaipur; explore an interactive matrix of the four suits and their constructive, grey and destructive sides. Feels like a personality-types site crossed with a card game.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171c);--soft:light-dark(#f5f5f7,#1d2027);--ink:light-dark(#343c4b,#e9ebf0);--mute:light-dark(#6b7280,#a3a9b5);--rule:light-dark(#e3e5ea,#2e323b);--acc:#7a1a2c;--acc2:light-dark(#7a1a2c,#e07a8d);--good:#33a474;--grey:#8a8f99;--bad:#d95d39;--wild:#343c4b;
+:root{color-scheme:only light;--bg:light-dark(#ffffff,#15171c);--soft:light-dark(#f5f5f7,#1d2027);--ink:light-dark(#343c4b,#e9ebf0);--mute:light-dark(#6b7280,#a3a9b5);--rule:light-dark(#e3e5ea,#2e323b);--acc:#7a1a2c;--acc2:light-dark(#7a1a2c,#e07a8d);--good:#33a474;--grey:#8a8f99;--bad:#d95d39;--wild:#343c4b;
 --h-bg:light-dark(#f7e4ea,#3a2229);--h-in:light-dark(#b03a5b,#f19ab2);--d-bg:light-dark(#fbf0d9,#3a3020);--d-in:light-dark(#b0761a,#f2c56a);--c-bg:light-dark(#e1f1e8,#1f3328);--c-in:light-dark(#2f8a5f,#7fd3a6);--s-bg:light-dark(#e2ecf5,#1f2a36);--s-in:light-dark(#2e6a9a,#8cc0eb);--j-bg:light-dark(#efe9f7,#2a2436);--j-in:light-dark(#6c4ab0,#c3a8f5)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:hidden}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;margin:0;line-height:1.15;color:var(--ink)}
@@ -263,14 +264,14 @@ details.story summary::-webkit-details-marker{display:none}details.story summary
 .t-w{background:#fff;color:#1d2230}.t-g{background:#c9ccd1;color:#1d2230;border-color:#b5b9bf}.t-b{background:#141519;color:#f2f2f2;border-color:#141519}
 .reader{position:fixed;inset:0;z-index:200;background:rgba(10,12,16,.55);display:flex;justify-content:center;align-items:flex-start;padding:4vh 16px;overflow:hidden}
 .reader[hidden]{display:none}
-.rdin{position:relative;width:min(760px,100%);max-height:92vh;overflow-y:auto;border-radius:24px;padding:28px clamp(20px,5vw,48px) 40px;outline:none;box-shadow:0 20px 60px rgba(0,0,0,.3)}
-.rdin.t-g{background:#d4d7dc}.rdin.t-b a,.rdin.t-b figcaption{color:#bbb}
-.rdx{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:50%;border:0;background:rgba(127,127,127,.25);color:inherit;font-size:26px;cursor:pointer;margin:-8px -12px 0 0;z-index:2}
+.rdin{position:relative;width:min(760px,100%);max-height:92vh;max-height:92dvh;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;overflow-y:auto;border-radius:24px;padding:28px clamp(20px,5vw,48px) 40px;outline:none;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.rdin.t-g{background:#d4d7dc}.rdin.t-b .rdx{background:#2c2e34}.rdend{display:block;margin:28px auto 0;min-height:48px;padding:0 26px;border-radius:999px;border:1.5px solid currentColor;background:none;color:inherit;font:700 15px "Red Hat Text",sans-serif;cursor:pointer}.rdin.t-b a,.rdin.t-b figcaption{color:#bbb}
+.rdx{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:50%;border:0;background:#e9eaee;box-shadow:0 2px 8px rgba(0,0,0,.15);color:inherit;font-size:26px;cursor:pointer;margin:-8px -12px 0 0;z-index:2}
 .rfig{margin:0 0 18px}.rfig img{width:100%;max-height:380px;object-fit:cover;border-radius:16px;display:block}.rfig figcaption{font-size:12px;opacity:.7;margin-top:6px}.rfig a{color:inherit}
 .rdy{font-size:13px;opacity:.7;margin:0 0 4px}.rdt{color:inherit;font:800 clamp(28px,5vw,40px)/1.1 "Red Hat Display",sans-serif;margin:0 0 18px}
 .rdtext h5{color:inherit;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:22px 0 6px;opacity:.75}.rdtext p{margin:0 0 14px;font-size:17px;line-height:1.75}
 .rdside{margin-top:24px;border-top:1px solid rgba(127,127,127,.35);padding-top:18px}.rdside .feel{font:700 20px/1.4 "Red Hat Display",sans-serif;margin:0 0 10px;background:none;border:0;padding:0;color:inherit}.rdside .shows{font-size:15px;margin:0}.rdside .shows b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.7}
-@media(max-width:600px){.reader{padding:0}.rdin{max-height:100vh;height:100vh;border-radius:0}}
+@media(max-width:600px){.reader{padding:0}.rdin{max-height:none;height:100%;border-radius:0;padding-bottom:calc(120px + env(safe-area-inset-bottom))}}
 .advice{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .adv{border:1px solid var(--rule);border-radius:20px;padding:22px 24px;background:var(--bg)}.adv h5{font:800 20px/1.25 "Red Hat Display",sans-serif;margin:0 0 8px;color:var(--ink)}.adv p{margin:0 0 12px;font-size:16px}
 .atry{background:var(--fb,var(--soft));border-radius:12px;padding:10px 14px;font-size:15px!important;margin:0!important}.atry b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--fi,var(--mute))}
@@ -293,7 +294,7 @@ footer{border-top:1px solid var(--rule);padding:30px 0 40px;color:var(--mute);fo
 </section>
 </main>
 <footer><div class="wrap">Four More Shots · Because it's human nature to ask for more.</div></footer>
-<script src="matrix.js"></script><script src="chars.js"></script><script src="long.js"></script><script src="deck.js"></script><script src="grow.js"></script><script src="media.js"></script>
+<script src="matrix.js"></script><script src="chars.js"></script><script src="long/host.js"></script><script src="long/giver.js"></script><script src="long/merchant.js"></script><script src="long/storyteller.js"></script><script src="long/builder.js"></script><script src="long/explorer.js"></script><script src="long/bearer.js"></script><script src="long/banker.js"></script><script src="long/strategist.js"></script><script src="long/sovereign.js"></script><script src="long/trickster.js"></script><script src="deck.js"></script><script src="grow.js"></script><script src="media.js"></script>
 <script>
 {
 const D=window.DECK,KEYS=Object.keys(D);
@@ -384,7 +385,7 @@ function openIssue(k){
   window._story=si=>{const st=c.stories[si],im=(window.MEDIA[k]||[])[si],lg=L&&L[si],tone=st.lvl===3?"w":["w","g","b"][st.lvl];
    $("rdin").className="rdin t-"+tone;
    $("rdin").innerHTML='<button type="button" class="rdx" aria-label="Close">×</button>'+(im?'<figure class="rfig"><img src="'+im.src+'" alt="'+esc(im.cap)+'" onerror="this.parentNode.remove()"><figcaption>'+esc(im.cap)+' · Photo: <a href="'+im.link+'" target="_blank" rel="noopener">'+esc(im.by)+'</a></figcaption></figure>':'')+
-   '<p class="rdy">'+esc(st.year)+' · '+esc(st.where)+'</p><h3 class="rdt">'+esc(st.title)+'</h3><div class="rdtext">'+(lg?longB(lg):beats(st))+'</div><div class="rdside"><p class="feel">'+esc(st.feel)+'</p><p class="shows"><b>What it shows</b>'+esc(st.shows)+'</p></div>';
+   '<p class="rdy">'+esc(st.year)+' · '+esc(st.where)+'</p><h3 class="rdt">'+esc(st.title)+'</h3><div class="rdtext">'+(lg?longB(lg):beats(st))+'</div><div class="rdside"><p class="feel">'+esc(st.feel)+'</p><p class="shows"><b>What it shows</b>'+esc(st.shows)+'</p></div><button type="button" class="rdx rdend">Close the story</button>';
    $("reader").hidden=false;document.body.style.overflow="hidden";$("rdin").scrollTop=0;$("rdin").focus()};
   $("body").innerHTML=
   '<div class="sec"><h3>Stories of '+esc(C.name.replace(/^The /,"the "))+'</h3><span>'+(c.joker?"One wild story":"From the bright side to the dark side")+'</span></div><div class="scards">'+
