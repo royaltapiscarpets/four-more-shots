@@ -38,7 +38,7 @@ h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:70
 <header class="topnav"><div class="wrap">
 <a class="logo" href="#home"><span class="dots"><span class="r">♥</span><span class="r">♦</span><span>♣</span><span>♠</span></span>Four More Shots</a>
 <nav class="links" aria-label="Sections"><a href="#home" data-v="home">Home</a><a href="#deck" data-v="deck">The Deck</a><a href="#happening" data-v="happening">Happening</a><a href="#concept" data-v="concept">The Concept</a><a href="#library" data-v="library">The Library</a></nav>
-<a class="pill" href="#deck">Draw today's card</a>
+<a class="pill" href="#deck">Draw a card</a>
 </div></header>
 
 <style>
@@ -62,7 +62,7 @@ h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:70
  <div class="hero wrap">
   <h1>The four forces that quietly run every human life</h1>
   <p>Belonging, money, knowledge and power. Most people are played by them without noticing. Learn to see the game, and surf it instead of drowning in it.</p>
-  <a class="pill" href="#deck">Draw today's card <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+  <a class="pill" href="#deck">Draw a card <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
   <div class="homecast" id="homecast"></div>
  </div>
  <div class="band" style="margin-top:-10px"><div class="wrap">
@@ -74,7 +74,7 @@ h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:70
    <div style="--fb:var(--s-bg);--fi:var(--s-in)"><b>♠</b><h4>Determination</h4><p>Whose will gets its way?</p></div>
   </div>
  </div></div>
- <div class="wrap homesec"><div class="feat"><div><span class="chip">The Deck</span><h2>One card a day, eleven characters</h2><p>Draw a face-down card and meet its character, from the Host to the Sovereign. Each one wears three masks, from the best of human nature to the worst, told through real stories from history.</p><a class="pill ghost" href="#deck">Open the deck</a></div><div class="art"><img src="chars/host.webp" alt=""><img src="chars/sovereign.webp" alt=""></div></div></div>
+ <div class="wrap homesec"><div class="feat"><div><span class="chip">The Deck</span><h2>Eleven cards, eleven characters</h2><p>Turn over any card, in any order, and meet its character, from the Host to the Sovereign. Each one wears three masks, from the best of human nature to the worst, told through real stories from history.</p><a class="pill ghost" href="#deck">Open the deck</a></div><div class="art"><img src="chars/host.webp" alt=""><img src="chars/sovereign.webp" alt=""></div></div></div>
  <div class="wrap homesec"><div class="feat flip"><div><span class="chip">Happening</span><h2>Good news you can use</h2><p>What's going on in India and Jaipur that's worth your time: events to go to, new rules that help you, and what's being built around you.</p><a class="pill ghost" href="#happening">See what's happening</a></div><div class="homenews" id="homenews"></div></div></div>
  <div class="wrap homesec"><div class="feat"><div><span class="chip">The Concept</span><h2>The whole map in one place</h2><p>The interactive matrix of all ten combinations, the spectrum from constructive to destructive, and the character who plays each one.</p><a class="pill ghost" href="#concept">Explore the concept</a></div><div class="art"><img src="chars/strategist.webp" alt=""><img src="chars/trickster.webp" alt=""></div></div></div>
  <div class="wrap homesec" style="padding-bottom:70px"><div class="feat flip"><div><span class="chip">The Library</span><h2>Reads to take with you</h2><p>Short pieces on how to use these forces in everyday life, starting with what you can consciously grow in each one.</p><a class="pill ghost" href="#library">Open the library</a></div><div class="art"><img src="chars/explorer.webp" alt=""><img src="chars/builder.webp" alt=""></div></div></div>
@@ -106,13 +106,13 @@ h1,h2,h3,h4,h5{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:70
 .tools{text-align:center;margin-top:8px}
 </style>
 <section class="view" id="deck" hidden>
- <div class="wrap phead"><span class="chip">The Deck</span><h1>Draw your card</h1><p>Eleven cards, eleven days, one of them a Joker. Each card you draw stays for 24 hours, then it's discarded.</p><p class="meta"><span id="date"></span> · <span id="day">Day 1 of 11</span></p></div>
+ <div class="wrap phead"><span class="chip">The Deck</span><h1>Pick a card</h1><p>Eleven cards, one of them a Joker. Open any card, in any order, as often as you like.</p><p class="meta">The deck gets fresh stories every 12 days · Next refresh: <span id="nextref"></span></p></div>
  <div class="wrap table">
   <p class="hint" id="hint">Pick one card</p><p class="hint2" id="hint2"></p>
   <div class="timer" id="timer" hidden><div class="tclock" role="timer" aria-label="Time left with this card"><span><b id="th">24</b><i>hours</i></span><span><b id="tm">00</b><i>minutes</i></span><span><b id="ts">00</b><i>seconds</i></span></div><div class="ttrack"><div class="tbar" id="tbar"></div></div><p class="tcap">left with this card</p></div>
   <div class="spread" id="spread" aria-label="The deck"></div>
   <div class="discard" id="discard"></div>
-  <div class="tools"><button class="pill ghost" id="reset" type="button">Reshuffle the deck</button></div>
+  <div class="tools"><button class="pill ghost" id="reset" type="button">Shuffle and turn all face-down</button></div>
  </div>
 
 <style>
@@ -307,13 +307,12 @@ const today=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
 const save=s=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const fresh=()=>({order:shuffle(KEYS),drawn:[]});
+const fresh=()=>({order:shuffle(KEYS),opened:[],cur:null});
 let S=load();
-if(!S||!S.order||S.order.length!==KEYS.length||(S.drawn.length>=KEYS.length&&!drawnToday()))S=fresh();
-if(DEMO&&(!S.demo)){const now=Date.now();S=fresh();S.demo=1;S.drawn=[0,1,2].map(i=>({k:S.order[i],t:now-(4-i)*864e5}));S.drawn.push({k:S.order[3],t:now-2*36e5})}
+if(!S||!S.order||S.order.length!==KEYS.length||!Array.isArray(S.opened))S=fresh();
 save(S);
 const $=id=>document.getElementById(id);
-$("date").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+{const n=new Date(),d=n.getDate(),cand=[1,13,25].map(x=>new Date(n.getFullYear(),n.getMonth(),x)).filter(x=>x.getDate()>d);const nx=cand[0]||new Date(n.getFullYear(),n.getMonth()+1,1);$("nextref").textContent=nx.toLocaleDateString(undefined,{day:"numeric",month:"long"});}
 
 const petals=[...Array(8)].map((_,i)=>'<ellipse cx="50" cy="60.5" rx="3.2" ry="8" transform="rotate('+(i*45)+' 50 70)"/>').join("");
 const petals2=[...Array(8)].map((_,i)=>'<ellipse cx="50" cy="63" rx="2" ry="5" transform="rotate('+(i*45+22.5)+' 50 70)"/>').join("");
@@ -332,51 +331,37 @@ function face(k){
   return '<div class="idx tl">'+st+'</div><div class="pip">'+portrait(k)+'</div><div class="idx br">'+st+'</div>';
 }
 
-const startOf=x=>x.t||new Date(x.d.split("-").map(Number).reduce((a,v,i)=>(i==0?a.setFullYear(v):i==1?a.setMonth(v-1):a.setDate(v),a),new Date(new Date().setHours(0,0,0,0)))).getTime();
-function drawnToday(){const l=S.drawn[S.drawn.length-1];return l&&Date.now()-startOf(l)<DAY?l.k:null}
-let tick=null;
-function timer(){const l=S.drawn[S.drawn.length-1],el=$("timer");if(!drawnToday()){el.hidden=true;clearInterval(tick);return}
- el.hidden=false;const end=startOf(l)+DAY;
- const up=()=>{const ms=Math.max(0,end-Date.now());if(!ms){clearInterval(tick);render();return}
-  const s=Math.floor(ms/1e3),p=n=>String(n).padStart(2,"0");
-  $("th").textContent=p(Math.floor(s/3600));$("tm").textContent=p(Math.floor(s%3600/60));$("ts").textContent=p(s%60);
-  $("tbar").style.width=(ms/DAY*100).toFixed(2)+"%"};
- clearInterval(tick);up();tick=setInterval(up,1000)}
-
+function timer(){}
 function layout(){
   const sp=$("spread"),W=sp.clientWidth||900,cw=sp.querySelector(".cw")?.offsetWidth||110;
-  const cards=[...sp.querySelectorAll(".cw")],n=cards.length;
+  const cards=[...sp.querySelectorAll(".cw")].filter(c=>!c.classList.contains("lead")),n=cards.length;sp.querySelectorAll(".cw.lead").forEach(c=>{c.style.left=(W-(c.offsetWidth||cw))/2+"px";c.style.top="0px";c.style.transform="rotate(0) scale(1.4)"});
   const base=Math.round(cw*1.4*0.95);const pad=22,step=n>1?Math.min(cw*.72,(W-cw-2*pad)/(n-1)):0,start=(W-(cw+step*(n-1)))/2;
   cards.forEach((c,i)=>{if(c.classList.contains("lead")){c.style.left=(W-cw)/2+"px";c.style.top="0px";c.style.transform="rotate(0) scale(1.4)";return}
     c.style.left=(start+i*step)+"px";c.style.top=(base+Math.abs(i-(n-1)/2)*4)+"px";c.style.transform="rotate("+((i-(n-1)/2)*2.4)+"deg)";c.style.zIndex=i});
 }
 
-function render(){
-  const sp=$("spread"),tk=drawnToday();
-  const left=S.order.filter(k=>!S.drawn.some(x=>x.k===k));
-  const past=S.drawn.filter(x=>x.k!==tk).map(x=>x.k);
-  const show=past.concat(left).concat(tk?[tk]:[]);
-  $("day").textContent="Day "+Math.min(S.drawn.length+(tk?0:1),KEYS.length)+" of "+KEYS.length;
-  sp.innerHTML=show.map(k=>{const isP=past.includes(k),up=k===tk||isP;return '<button class="cw'+(k===tk?" lead":isP?" past":(tk?" dim":""))+'" type="button" data-k="'+k+'" aria-label="'+(k===tk?"Today’s card":isP?"Read "+CHARS[k].name+" again":"Face-down card")+'"'+(tk&&!isP?" disabled":"")+'><div class="in"'+(up?' style="transform:rotateY(180deg)"':"")+'><div class="f bk">'+BACK+'</div><div class="f fr">'+face(k)+'</div></div></button>'}).join("");
-  layout();timer();
-  const prev=S.drawn.filter(x=>x.k!==tk);
-  $("discard").innerHTML=(DEMO?"<b>Demo:</b> pretending you've been drawing for 4 days. ":"")+(prev.length?"The face-up cards are ones you've already drawn. Read one again: "+prev.map(x=>'<button type="button" class="again" data-k="'+x.k+'">'+esc(CHARS[x.k].name)+'</button>').join(""):"");
-  $("discard").querySelectorAll(".again").forEach(b=>b.onclick=()=>{openIssue(b.dataset.k);$("issue").scrollIntoView({behavior:"smooth",block:"start"})});
-  if(tk){$("hint").textContent=tk==="JOKER"?"You drew the Joker.":"Today’s card";
-    $("hint2").textContent=left.length?"When the clock runs out, this card joins the face-up pile and you draw from the "+left.length+" left.":"That was the last card. A freshly researched deck arrives when the clock runs out.";openIssue(tk)}
-  else{$("hint").textContent=left.length===1?"Last day. The final card picks itself.":"Pick one card. It stays with you for the day.";
-    $("hint2").textContent="Tap any card to turn it over.";
-    $("issue").style.display="none";
-    sp.querySelectorAll(".cw:not(.past)").forEach(b=>b.onclick=()=>pick(b))}
-  sp.querySelectorAll(".cw.past").forEach(b=>b.onclick=()=>{openIssue(b.dataset.k);$("issue").scrollIntoView({behavior:"smooth",block:"start"})});
+function hints(){
+  $("hint").textContent=S.cur?CHARS[S.cur].name:"Pick any card";
+  $("hint2").textContent=S.cur?"Tap another card whenever you like. Cards you've opened stay face-up.":"Tap a card to turn it over. Open as many as you like.";
+  const op=S.opened.filter(k=>k!==S.cur);
+  $("discard").innerHTML=op.length?"Opened: "+op.map(k=>'<button type="button" class="again" data-k="'+k+'">'+esc(CHARS[k].name)+'</button>').join(""):"";
+  $("discard").querySelectorAll(".again").forEach(b=>b.onclick=()=>select(b.dataset.k));
 }
-
-function pick(b){
-  const k=b.dataset.k;S.drawn.push({k,d:today(),t:Date.now()});save(S);
-  const sp=$("spread");sp.querySelectorAll(".cw").forEach(c=>{c.disabled=true;if(c!==b)c.classList.add("dim")});
-  b.classList.add("lead");layout();
-  setTimeout(()=>b.querySelector(".in").style.transform="rotateY(180deg)",250);
-  setTimeout(()=>{render();$("issue").scrollIntoView({behavior:"smooth",block:"start"})},750);
+function render(){
+  const sp=$("spread");
+  sp.innerHTML=S.order.map(k=>{const op=S.opened.includes(k);return '<button class="cw'+(k===S.cur?" lead":op?" past":"")+'" type="button" data-k="'+k+'" aria-label="'+(op?"Open "+esc(CHARS[k].name):"Face-down card")+'"><div class="in"'+(op?' style="transform:rotateY(180deg)"':"")+'><div class="f bk">'+BACK+'</div><div class="f fr">'+face(k)+'</div></div></button>'}).join("");
+  sp.querySelectorAll(".cw").forEach(b=>b.onclick=()=>select(b.dataset.k));
+  layout();hints();
+  if(S.cur)openIssue(S.cur);else $("issue").style.display="none";
+}
+function select(k){
+  if(k===S.cur){$("issue").scrollIntoView({behavior:"smooth",block:"start"});return}
+  const first=!S.opened.includes(k);if(first)S.opened.push(k);S.cur=k;save(S);
+  const sp=$("spread");let b=null;
+  sp.querySelectorAll(".cw").forEach(c=>{const kk=c.dataset.k;c.classList.toggle("lead",kk===k);c.classList.toggle("past",kk!==k&&S.opened.includes(kk));c.setAttribute("aria-label",S.opened.includes(kk)?"Open "+CHARS[kk].name:"Face-down card");if(kk===k)b=c});
+  layout();hints();
+  if(first)setTimeout(()=>b.querySelector(".in").style.transform="rotateY(180deg)",250);
+  setTimeout(()=>{openIssue(k);$("issue").scrollIntoView({behavior:"smooth",block:"start"})},first?800:400);
 }
 
 const PLATE='';
@@ -447,7 +432,7 @@ $("stair").addEventListener("click",e=>{const b=e.target.closest(".mc");if(b){ce
 $("wildb").onclick=()=>{cell="JOKER";cmp=false;draw()};
 $("cmpb").onclick=()=>{if(cell==="JOKER")cell="♠";cmp=!cmp;draw()};
 $("mreset").onclick=()=>{cell="♠";setLv(0,true)};
-$("reset").onclick=()=>{clearInterval(tick);S=fresh();save(S);$("issue").style.display="none";render();$("deck").scrollIntoView({behavior:"smooth"})};
+$("reset").onclick=()=>{S=fresh();save(S);$("issue").style.display="none";render();$("deck").scrollIntoView({behavior:"smooth"})};
 spec();draw();
 }
 const gitem=x=>'<div class="git"><h5>'+esc(x[0])+'</h5><p>'+esc(x[1])+'</p><p class="t"><b>Try this</b>'+esc(x[2])+'</p><p class="sp"><b>Spot it</b>'+esc(x[3])+'</p></div>';
