@@ -358,68 +358,53 @@ hacks:[
 sources:[["Zheng Yi Sao","https://en.wikipedia.org/wiki/Zheng_Yi_Sao"],["World History Encyclopedia, Zheng Yi Sao","https://www.worldhistory.org/Zheng_Yi_Sao/"]]}
 };
 window.SHOTS = {
- "edition": "18 December 2026",
+ "edition": "19 December 2026",
  "rows": [
   {
    "name": "India",
    "items": [
     {
-     "tag": "Event",
-     "head": "Purana Qila opens rooms that were shut for centuries",
-     "teaser": "A 108-day art festival has taken over Delhi's Old Fort and 21 other sites, and some of the fort's ancient chambers are open to the public for the first time.",
-     "what": "The second India Biennale runs from 4 December to 21 March across Delhi's monuments, with Purana Qila at its heart. Old cells inside the fort that had been closed for centuries were restored to hold the work. More than 110 exhibitions and over 145 performances are spread across the city.",
-     "act": "Passes start at ₹100. Go on a weekday morning, start at Purana Qila, and take someone who has never been to a gallery.",
+     "tag": "This weekend",
+     "head": "Last two days of Goa's big free arts festival",
+     "teaser": "Serendipity Arts Festival wraps up in Panjim on Sunday. Entry is free with a pass, and the riverside shows are still running.",
+     "what": "The 11th Serendipity Arts Festival runs from 13 to 20 December across Panjim, at venues including the Old GMC Complex, Azad Maidan, the Art Park and the Arena at Nagalli Hills. Sunday's programme includes a Kathakali telling of Hemingway's The Old Man and the Sea at Azad Maidan, and the Mandovi river music cruises sail daily from 5 to 6 pm.",
+     "act": "Register for the free Art Pass on serendipityartsfestival.com before you go. Evening concerts are ₹99 and the river cruises ₹499; expect crowds today, Goa Liberation Day.",
      "src": [
-      "Local Samosa",
-      "https://www.localsamosa.com/explore/delhi-events-in-december-2026-12839225"
-     ],
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Purana_Qila_in_Delhi_03-2016_img1.jpg/960px-Purana_Qila_in_Delhi_03-2016_img1.jpg",
-      "by": "A.Savin, FAL",
-      "link": "https://commons.wikimedia.org/wiki/File:Purana_Qila_in_Delhi_03-2016_img1.jpg"
-     }
+      "Outlook Traveller",
+      "https://www.outlooktraveller.com/News/serendipity-arts-festival-2026-dates-venues-tickets-and-what-to-expect"
+     ]
     },
     {
      "tag": "New rule",
-     "head": "From 1 January, a scam may cost you less",
-     "teaser": "New RBI rules start on New Year's Day. One of them can put money back in your pocket if you're ever hit by a digital fraud.",
-     "what": "From 1 January 2027, if you lose up to ₹50,000 to a digital fraud, you can claim back 85% of it, up to ₹25,000, once in your lifetime. Banks must also settle domestic fraud complaints within 45 days. Alongside this, banks no longer have to send an SMS for every payment of ₹500 or less.",
-     "act": "Turn on app or email alerts for every transaction now, and save your bank's fraud number. If anything goes wrong, complain the same day.",
+     "head": "No signal for a day? Your telco owes you",
+     "teaser": "From 1 January, a long mobile outage comes with automatic compensation, and operators must show where their network really works.",
+     "what": "Under TRAI rules taking effect on 1 January 2027, telecom operators must compensate customers after a significant outage lasting more than 24 hours. Prepaid users get their plan extended and postpaid users get a cut in rental. Operators must also publish coverage maps and separate 4G and 5G speed figures.",
+     "act": "Note the date and hours of any long outage and check that the extension or rebate shows up. Before switching operators, compare their coverage maps for your area.",
      "src": [
-      "Calcguru (RBI rules)",
-      "https://calcguru.in/tax-updates/rbi-sms-alert-rs-500-fraud-compensation-rules-1-january-2027/"
-     ],
-     "img": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/RBI-Tower.jpg",
-      "by": "CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:RBI-Tower.jpg"
-     }
-    },
-    {
-     "tag": "Travel",
-     "head": "A third Vande Bharat to Srinagar, starting tomorrow",
-     "teaser": "Snow season usually means cancelled flights and closed roads to Kashmir. A new train adds seats on the one route that keeps running.",
-     "what": "Indian Railways launched a third Vande Bharat Express between Jammu Tawi and Srinagar on 18 December, with regular runs from 19 December. The eight-coach train covers the 267 km in about 4 hours 40 minutes, six days a week (not Wednesdays), stopping at Udhampur. It leaves Jammu at 10:30 am and Srinagar at 4 pm.",
-     "act": "If you've wanted to see Kashmir in snow, this is the easiest way in. Book on IRCTC early, as the existing trains are often full.",
-     "src": [
-      "Newsy Today (via The Indian Express)",
-      "https://www.newsy-today.com/railways-to-add-3rd-jammu-srinagar-vande-bharat-for-winter-operations/"
-     ],
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Srinagar_vande_Bharat.jpg/960px-Srinagar_vande_Bharat.jpg",
-      "by": "Sid Sharma5911, CC BY 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Srinagar_vande_Bharat.jpg"
-     }
+      "The Pioneer",
+      "https://dailypioneer.com/business-and-finance/new-rules-from-january-1-2027-bank-sms-alerts-sim-binding-used-car-sales-and-more"
+     ]
     },
     {
      "tag": "Your rights",
-     "head": "The ₹1 refund that cost a giant ₹7,500",
-     "teaser": "One customer refused to accept a ₹1 refund as store credit. Another's new electric scooter died within months. Both took on big companies and won.",
-     "what": "A consumer forum ordered Reliance Retail to pay ₹7,500 compensation for putting a ₹1 refund into a reward wallet instead of back to the customer's payment method. In Bhopal, a consumer commission ordered Ola Electric to refund ₹93,999 with 9% interest, plus ₹15,000 compensation, after a scooter's motor failed within months.",
-     "act": "Keep bills and screenshots. Complain to the company in writing first, then call the National Consumer Helpline on 1915 or file online on e-Daakhil. You usually don't need a lawyer.",
+     "head": "Shopping sites must stop faking discounts",
+     "teaser": "From New Year's Day, a 'sale' price online has to be shown against the lowest price of the past 30 days, and paid listings must say so.",
+     "what": "The Consumer Protection (E-Commerce) Amendment Rules, 2026, notified by the Department of Consumer Affairs in September, take effect on 1 January 2027. Platforms must show the lowest price of the previous 30 days next to any discount, label sponsored listings clearly, avoid rigging search results, show country of origin for imports, and give you a copy of any complaint you file. Marketplaces also need your clear consent to use your data for other purposes.",
+     "act": "From January, check the 30-day price before trusting a big 'discount'. If a site hides it or ignores your complaint, report it to the National Consumer Helpline on 1915.",
      "src": [
-      "Legal Suvidha",
-      "https://legalsuvidha.com/latest-updates/india-consumer-court-rulings-spotlight-issues-131226"
+      "ShopAppy",
+      "https://shopappy.com/news/policy-regulation/india-ecommerce-rules-january-2027"
+     ]
+    },
+    {
+     "tag": "Investment",
+     "head": "Carlsberg's India IPO closes Monday",
+     "teaser": "The brewer behind Tuborg is selling shares in its Indian arm, and the issue was more than twice subscribed by Friday.",
+     "what": "Carlsberg India's ₹3,763 crore IPO opened on 17 December and closes on 21 December, at ₹404 to ₹425 a share. It is entirely an offer for sale by the promoter, so the company itself raises no new money. Bids reached 2.32 times the shares on offer by the end of day two, and listing on the BSE and NSE is planned for 24 December.",
+     "act": "Read the prospectus before bidding, not the grey-market buzz. Apply through your bank's ASBA or a UPI-linked broker app by Monday's close.",
+     "src": [
+      "The Daily Jagran",
+      "https://www.thedailyjagran.com/business/news/carlsberg-india-ipo-day-2-issue-subscribed-2-32x-so-far-check-price-band-listing-date-10340460"
      ]
     }
    ]
@@ -429,13 +414,13 @@ window.SHOTS = {
    "items": [
     {
      "tag": "This weekend",
-     "head": "Folk music on the walls of Jaigarh",
-     "teaser": "For three days, the fort above Amer turns into a stage for folk and world music, talks, food and crafts. It's on right now.",
-     "what": "The third Jaigarh Heritage Festival runs from 18 to 20 December at Jaigarh Fort. It brings together global music, Rajasthan's folk traditions and conversations on living heritage, with crafts and food stalls.",
-     "act": "Go on Sunday for a calmer day and pair it with Amer on the way. Tickets are on District.",
+     "head": "Jaigarh's festival ends with qawwali and Sona Mohapatra",
+     "teaser": "The heritage festival on the hill above Amer has one day left, and Sunday brings its biggest evening.",
+     "what": "The third Jaigarh Heritage Festival runs until Sunday 20 December at Jaigarh Fort. Saturday night has Niger's guitarist Bombino and the Barmer Boys; Sunday has a noon session on water and survival in Rajasthan, a talk on Gayatri Devi at 3 pm, and an evening with Sona Mohapatra, Rehmat-e-Nusrat qawwali and the Mandolin Sisters.",
+     "act": "A day pass (11 am to 6 pm) is ₹250 and an evening pass ₹799 on District; the day pass doesn't get you into the night concerts. General passes include the festival shuttle up the hill.",
      "src": [
-      "Tour Travel World",
-      "https://www.tourtravelworld.com/blog/jaigarh-heritage-festival.htm"
+      "India Art Review",
+      "https://indiaartreview.com/stories/jaigarh-heritage-festival-2026-jaipur/"
      ],
      "img": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20191218_Jaigarh_Fort%2C_Amer%2C_Jaipur_1551_9335.jpg/960px-20191218_Jaigarh_Fort%2C_Amer%2C_Jaipur_1551_9335.jpg",
@@ -444,46 +429,36 @@ window.SHOTS = {
      }
     },
     {
-     "tag": "Construction",
-     "head": "A 42-km Orange Line starts taking shape",
-     "teaser": "Jaipur's second metro line has its first builder. If you live or drive near Tonk Road or Sitapura, the next five years will change your commute.",
-     "what": "Jaipur Metro Phase 2 is a 42.8 km north–south line from Prahladpura to Todi Mod, with 36 stations, two of them underground at the airport and Sanganer, at an estimated cost of ₹12,260 crore. The first contract, for 10 stations from Prahladpura to Pinjrapole Gaushala, has been awarded. Completion is targeted for 2031.",
-     "act": "Expect diversions on Tonk Road and around Sitapura. If you're buying, renting or opening a shop, check the planned station map first: being near a station is worth money.",
+     "tag": "Event",
+     "head": "Tigers take over Jawahar Kala Kendra",
+     "teaser": "A three-day festival of tiger photography, paintings and films is on at JKK until Sunday evening.",
+     "what": "The Jaipur Tiger Festival, organised by the Rajasthan Heritage, Art & Cultural Foundation, runs at Jawahar Kala Kendra from 18 to 20 December, 10 am to 8 pm. It has tiger photographs and paintings, wildlife exhibits, workshops, screenings, and sessions where you can meet the photographers and artists.",
+     "act": "Entry starts free, but every visitor needs a ticket from District, children included. A good outing for kids before a Ranthambore trip.",
      "src": [
-      "The Metro Rail Guy",
-      "https://themetrorailguy.com/2026/01/11/13-bidders-for-jaipur-metro-phase-2s-first-civil-contract-2c-01/"
-     ],
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jaipur_03-2016_34_Jaipur_Metro.jpg/960px-Jaipur_03-2016_34_Jaipur_Metro.jpg",
-      "by": "A.Savin, FAL",
-      "link": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_34_Jaipur_Metro.jpg"
-     }
+      "District",
+      "https://www.district.in/events/jaipur-tiger-festival-dec18-2026-buy-tickets"
+     ]
     },
     {
-     "tag": "Investment",
-     "head": "Jaipur's luxury hotel boom",
-     "teaser": "Hilton, Marriott, IHG and the Taj group are all building around Jaipur, and India's first Waldorf Astoria is coming to the Aravallis.",
-     "what": "Hilton has signed India's first Waldorf Astoria for Jaipur: 22 acres overlooking the Aravalli Hills with 51 pool villas, due in 2027. A Conrad is planned in Mansarovar, an InterContinental at Achrol on the Delhi road, and a Sheraton on the Ajmer highway.",
-     "act": "If you supply weddings, events, interiors or hospitality, this is a decade of new clients. If you own land on the Ajmer or Delhi roads, don't sell in a hurry.",
+     "tag": "Coming up",
+     "head": "Jaipur Jewellery Show opens on Tuesday",
+     "teaser": "One of India's biggest gem and jewellery fairs returns to JECC for four days, this year built around coloured gemstones.",
+     "what": "The Jaipur Jewellery Show runs from 22 to 25 December at the Novotel Jaipur Convention Centre (JECC), Sitapura. This year's theme is coloured gemstones as part of Jaipur's heritage. It is open to both trade buyers and the public, and Chief Minister Bhajan Lal Sharma is due to inaugurate it on 22 December.",
+     "act": "If you're buying for a wedding, compare designs and prices from hundreds of makers under one roof. If you're in the trade, it's the year's best place to meet exporters and buyers.",
      "src": [
-      "Hospitality Net",
-      "https://hospitalitynet.org/announcement/41009405.html"
-     ],
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/The_serene_Maota_Lake_at_the_pinnacle_of_Aravalli_Hills.jpg/960px-The_serene_Maota_Lake_at_the_pinnacle_of_Aravalli_Hills.jpg",
-      "by": "Starlightthinker, CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:The_serene_Maota_Lake_at_the_pinnacle_of_Aravalli_Hills.jpg"
-     }
+      "Jewel Bharat",
+      "https://jewelbharat.com/cm-bhajan-lal-sharma-unveils-jjs-2026-theme-poster/"
+     ]
     },
     {
-     "tag": "New opening",
-     "head": "Birazo pulls up a chair near Ajmer Road",
-     "teaser": "A new 80-seat music-led cocktail and dining spot has opened at Hathroi Fort, named after the Rajasthani welcome \"birajo\", please have a seat.",
-     "what": "Birazo opened on 3 December on the fourth floor at Sanjay Marg, Hathroi Fort, near Ajmer Road. It serves global dishes with Indian flavours and contemporary cocktails, with jazz and house in the evenings. It's built for sitting and talking rather than clubbing.",
-     "act": "A good pick for a December catch-up with old friends: go early in the evening, before the music gets going.",
+     "tag": "Today",
+     "head": "A free-entry tech and startup Saturday",
+     "teaser": "Developers, founders and the curious have a full day of meetups across the city today.",
+     "what": "DevFest Jaipur 2026, the developer community's annual Google-tech conference, starts at 8 am at the Rajasthan International Center in Jhalana. A BrowserStack meetup in Malviya Nagar and a data-streaming meetup at KPMG near SMS Stadium start at 11 am, and a free Entrepreneur's Mixer runs from 5 pm in Raja Park.",
+     "act": "Pick one, bring a laptop and some business cards. Check the listing for registration first, as community events often cap seats.",
      "src": [
-      "Restaurant India",
-      "https://www.restaurantindia.in/news/birazo-to-open-80-seater-cocktail-and-dining-destination-in-jaipur.n17865"
+      "Jaipur2Go",
+      "https://jaipur2go.in/this-weekend"
      ]
     }
    ]
