@@ -358,59 +358,64 @@ hacks:[
 sources:[["Zheng Yi Sao","https://en.wikipedia.org/wiki/Zheng_Yi_Sao"],["World History Encyclopedia, Zheng Yi Sao","https://www.worldhistory.org/Zheng_Yi_Sao/"]]}
 };
 window.SHOTS = {
- "edition": "20 December 2026",
+ "edition": "21 December 2026",
  "rows": [
   {
    "name": "India",
    "items": [
     {
-     "tag": "Investment",
-     "head": "Drone-maker Sagar Defence opens its IPO on Tuesday",
-     "teaser": "A ₹3,409-crore issue from a maker of unmanned boats, underwater vehicles and drones is open for bids from 22 to 24 December.",
-     "what": "Sagar Defence Engineering, founded in 2015, builds autonomous and robotic systems for sea, air and land use. Its IPO is priced at ₹93–98 a share and combines about ₹1,200 crore of new shares with an offer for sale of about ₹2,210 crore by existing holders. One lot is 153 shares, so the retail minimum is ₹14,994 at the top of the band. Allotment is due on 28 December and listing on the BSE and NSE on 30 December; only 10% of the net issue is kept for retail investors.",
-     "act": "If you're interested, read the prospectus and apply through your broker or bank's UPI/ASBA option before Thursday's close. With a small retail quota, don't count on getting a full allotment.",
+     "tag": "Your rights",
+     "head": "From 1 January, banks can't push products you didn't ask for",
+     "teaser": "RBI's new anti-mis-selling rules kick in with the new year, and a bank that breaks them must hand your money back.",
+     "what": "Reserve Bank of India rules taking effect on 1 January 2027 require banks and their sales agents to get your explicit consent before selling anything, with the default answer set to \"No\". Bundling a loan with a particular insurer's policy, dark patterns in apps and pushy marketing to people who haven't opted in are banned, and staff can't take incentives from third-party product makers. The rules cover the bank's own products and the insurance, mutual funds and other investments it sells. If a mis-selling complaint is upheld, the bank must refund the full amount paid and compensate you for losses.",
+     "act": "Check recent loan or account paperwork for add-ons like insurance you never chose. From January, refuse any bundle, keep screenshots of pre-ticked boxes, and complain to the bank and then the RBI Ombudsman if you were mis-sold.",
      "src": [
-      "Groww",
-      "https://groww.in/blog/sagar-defence-engineering-ipo-to-open-on-december-22-2026-check-price-band-issue-size-and-key-details"
+      "Moneylife",
+      "https://www.moneylife.in/article/rbi-cracks-down-on-misselling-banks-barred-from-forced-bundling-dark-patterns-and-aggressive-sales-tactics/80785/129290.html"
+     ],
+     "img": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/RBI-Tower.jpg",
+      "by": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:RBI-Tower.jpg"
+     }
+    },
+    {
+     "tag": "Investment",
+     "head": "Krishna Buildspace IPO opens Tuesday at ₹129–136",
+     "teaser": "A ₹135-crore issue from an EPC construction firm, with 35% of the offer set aside for retail investors.",
+     "what": "Krishna Buildspace, an engineering-procurement-construction company that designs, plans and builds projects, opens its IPO on 22 December and closes it on 24 December. The price band is ₹129–136, valuing the company at about ₹1,081 crore at the top end. The issue is mostly new shares (up to 90 lakh) plus an offer for sale of up to 9 lakh, and the money raised goes to working capital and new machinery. Listing on the BSE and NSE is set for 30 December.",
+     "act": "If you're considering it, read the red herring prospectus and the order book before bidding through your broker or UPI/ASBA by Thursday. It opens the same days as Sagar Defence's issue, so decide where your money goes.",
+     "src": [
+      "Free Press Journal",
+      "https://freepressjournal.in/business/krishna-buildspace-gears-up-for-stock-market-debut-135-crore-ipo-to-open-on-december-22"
+     ]
+    },
+    {
+     "tag": "Event",
+     "head": "Goa's year-end festival week: Arijit Singh and Karan Aujla headline HOME",
+     "teaser": "North Goa lines up open-air music from Christmas to New Year, with the big two-day HOME Festival at Vagator on 29–30 December.",
+     "what": "HOME Festival runs on 29 and 30 December at Vagator Hills from 2 pm to 10 pm, headlined by Arijit Singh and Karan Aujla; general passes are listed at ₹6,999 and VIP at ₹9,999. Anjunadeep Open Air plays Thalassa in Ashwem on New Year's Eve, from ₹2,800. Smaller events fill the week, including the HEYA! Christmas edition at Salud, Vagator, from 25 to 27 December at about ₹949.",
+     "act": "Book tickets and a room early, since North Goa fills up in the last week of December. Check the official ticketing app for final prices and entry rules before you travel.",
+     "src": [
+      "Goa.me",
+      "https://www.goa.me/post/goa-music-festivals-december-2026"
      ]
     },
     {
      "tag": "Travel",
-     "head": "A third Vande Bharat now links Jammu and Srinagar",
-     "teaser": "More seats on the Kashmir rail route, with a new stop at Udhampur, just as winter travel picks up.",
-     "what": "Railway minister Ashwini Vaishnaw and Dr Jitendra Singh flagged off the third Vande Bharat Express (26407/26408) between Jammu Tawi and Srinagar on 17 December. The eight-coach train runs six days a week via Udhampur and Shri Mata Vaishno Devi Katra, and is fitted with heated windshields for winter. The two existing services on the route have also been lengthened from 16 to 20 coaches.",
-     "act": "Planning a Kashmir or Vaishno Devi trip this winter? Check the new train on the IRCTC app; Railways says its regular timetable will be notified separately.",
+     "head": "New Jammu–Srinagar Vande Bharat: the timetable is out",
+     "teaser": "The third Vande Bharat on the Kashmir line started regular runs on 19 December, leaving Jammu at 10:30 am.",
+     "what": "Train 26407 departs Jammu Tawi at 10:30 am and reaches Srinagar at 3:10 pm; the return, 26408, leaves Srinagar at 4 pm and arrives in Jammu at 8:40 pm. It runs every day except Wednesday and stops at Udhampur and Shri Mata Vaishno Devi Katra. The 266.66 km trip takes 4 hours 40 minutes.",
+     "act": "Planning a Kashmir or Vaishno Devi trip over the holidays? Book on IRCTC now; the train is in demand and snow season is starting.",
      "src": [
-      "Business Today",
-      "https://www.businesstoday.in/india/story/ashwini-vaishnaw-flags-off-third-vande-bharat-between-jammu-and-srinagar-heres-what-passengers-should-know-574034-2026-12-17"
+      "Greater Kashmir",
+      "https://www.greaterkashmir.com/jammu-kashmir/northern-railway-issues-timetable-for-third-vande-bharat-express-between-jammu-and-srinagar-12918799"
      ],
      "img": {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Srinagar_vande_Bharat.jpg/960px-Srinagar_vande_Bharat.jpg",
       "by": "Sid Sharma5911, CC BY 4.0",
       "link": "https://commons.wikimedia.org/wiki/File:Srinagar_vande_Bharat.jpg"
      }
-    },
-    {
-     "tag": "Your rights",
-     "head": "Airline must pay flyers it didn't tell about a schedule change",
-     "teaser": "A consumer commission has ruled that moving a flight earlier without proving passengers were told is deficient service.",
-     "what": "The Thrissur District Consumer Disputes Redressal Commission in Kerala ordered an airline to pay 15 passengers about ₹2.09 lakh in total. Their Hyderabad–Kochi flight had been moved earlier without notice, so they missed it and bought new tickets at ₹2,990 each. The award covers the ticket costs, ₹1.5 lakh in compensation and ₹15,000 in costs; the complaint against the travel agent was dismissed.",
-     "act": "If an airline reschedules and you weren't properly told, keep your booking and any messages and claim a refund or compensation. If it refuses, you can file a complaint online through e-Daakhil at your district consumer commission.",
-     "src": [
-      "News Dive",
-      "https://newsdive.net/2026/12/17/airline-ordered-to-pay-2-lakh-to-15-passengers-after-advancing-flight-without-notice/"
-     ]
-    },
-    {
-     "tag": "This weekend",
-     "head": "Delhi's Christmas markets: last day at JLN, more after Christmas Eve",
-     "teaser": "Two gift-and-food markets close at the Jawaharlal Nehru Stadium today, and a few more run through next weekend.",
-     "what": "The Sorbet Soirée Christmas Market is open at JLN Stadium (Gate 1) until 8 pm today, with tickets from ₹199 on District and free entry for under-12s; Boho Bazaar's Christmas market is also at JLN today from noon. In Noida, the Ikigai Christmas Carnival runs today at Sector 134 from 11 am to 8 pm. Zoofari's Christmas Wonderland in Mandi returns from 24 to 27 December, with tickets from ₹2,999.",
-     "act": "For gifts from small makers, go to JLN this afternoon. For a ticketed family outing over Christmas, book the Mandi or Noida events ahead.",
-     "src": [
-      "Time Out Delhi",
-      "https://www.timeout.com/delhi/news/the-best-christmas-2026-markets-for-gift-shopping-in-delhi-ncr-120326"
-     ]
     }
    ]
   },
@@ -418,47 +423,47 @@ window.SHOTS = {
    "name": "Jaipur",
    "items": [
     {
+     "tag": "Event",
+     "head": "Jairangam theatre festival takes over JKK from Thursday",
+     "teaser": "Four days of plays at Jawahar Kala Kendra, from Christmas Eve to Sunday.",
+     "what": "Jairangam, the Jaipur Theatre Festival, runs from Thursday 24 to Sunday 27 December at Jawahar Kala Kendra on JLN Marg. Shows are spread across the day, from late morning into the night. Listings show a ₹1,500 ticket; individual play prices and the full line-up are on the festival's booking pages.",
+     "act": "Pick a play or two from the schedule and book ahead; JKK's auditoriums are small and popular shows sell out.",
+     "src": [
+      "New in Jaipur",
+      "https://www.newinjaipur.com/jaipur/events"
+     ]
+    },
+    {
      "tag": "Coming up",
-     "head": "Jaipur Jewellery Show opens Tuesday at JECC",
-     "teaser": "Four days of gem and jewellery stalls under one roof, themed on coloured gemstones.",
-     "what": "The Jaipur Jewellery Show runs from 22 to 25 December at the Jaipur Exhibition & Convention Centre (JECC) in Sitapura. This edition is built around coloured gemstones and Jaipur's place in that trade. It is open both to trade buyers and to the public, and Chief Minister Bhajan Lal Sharma is due to inaugurate it on the first day.",
-     "act": "Buying for a wedding? Compare designs and prices from many makers in one visit, and ask for a gem certificate with anything costly.",
+     "head": "Jaipur Jewellery Show opens tomorrow, entry free",
+     "teaser": "The December show at JECC, Sitapura, runs from Tuesday to Christmas Day.",
+     "what": "The Jaipur Jewellery Show is on from 22 to 25 December at the Jaipur Exhibition & Convention Centre in Sitapura, with coloured gemstones as this year's theme. Entry is listed as free for visitors as well as trade buyers, and Chief Minister Bhajan Lal Sharma is expected to open it.",
+     "act": "If you're shopping for a wedding or gifts, compare makers in one visit and insist on a lab certificate for any expensive stone.",
      "src": [
       "Jewel Bharat",
       "https://jewelbharat.com/cm-bhajan-lal-sharma-unveils-jjs-2026-theme-poster/"
      ]
     },
     {
-     "tag": "Event",
-     "head": "A 13-day street bazaar opens in Mansarovar on Wednesday",
-     "teaser": "Thrift, crafts, food, live bands and open-air cinema at VT Road Ground, from 23 December to 4 January.",
-     "what": "Street & Soul Bazaar takes over VT Road Ground in Mansarovar from Wednesday 23 December to Monday 4 January, opening at 11 am daily. It mixes thrift and streetwear with handloom textiles, silver jewellery and local crafts, along with food stalls, live music, jam sessions and indie film screenings. It is outdoors and welcomes kids and pets; everyone aged three and up needs a ticket.",
-     "act": "Check the District listing for tickets before you go, as it was showing sold out when we looked. Evenings are best for the music and films.",
+     "tag": "Christmas",
+     "head": "The Winter Flea sets up at Birla Auditorium",
+     "teaser": "A three-day flea market of small brands, food and music from 24 to 26 December.",
+     "what": "The Winter Flea runs from Thursday 24 to Saturday 26 December at Birla Auditorium, opening at noon and going late into the evening. Entry is listed from ₹799.",
+     "act": "Go on the 24th for Christmas gifts from local makers, and check the organiser's page for the final line-up before you buy a pass.",
      "src": [
-      "District",
-      "https://www.district.in/events/street-soul-bazaar-dec23-2026-buy-tickets"
+      "New in Jaipur",
+      "https://www.newinjaipur.com/jaipur/events"
      ]
     },
     {
-     "tag": "Today",
-     "head": "Pre-Christmas makers' market at Aangan, Kalaneri",
-     "teaser": "A small creative market with handmade goods and workshops runs from noon today.",
-     "what": "The Jolly Collective, hosted by Aangan Life with Echoes Within and Bloom by Aryaa, opens at 12 pm today at Aangan in Kalaneri, Jaipur. It brings together local makers selling handmade products, plus hands-on workshops. Entry starts at ₹50 and every visitor needs a ticket; workshops and purchases are paid to the artists directly.",
-     "act": "A good stop for one-of-a-kind Christmas gifts. Get your entry ticket on District and carry cash or UPI for the stalls.",
+     "tag": "Free entry",
+     "head": "Royal Food Expo opens at Mansarovar on Christmas Day",
+     "teaser": "A free food fair at VT Road Ground, running daily through the New Year week.",
+     "what": "The Royal Food Expo 2026 opens on Friday 25 December at VT Road Ground in Mansarovar and runs from 10 am to 7 pm daily. Entry is listed as free, and the listing shows it continuing into the first days of January.",
+     "act": "A cheap family outing over the holidays: go hungry, carry cash for stalls, and confirm the closing date with the organisers before a late-week visit.",
      "src": [
-      "District",
-      "https://www.district.in/events/the-jolly-collective-by-echoes-within-dec20-2026-buy-tickets"
-     ]
-    },
-    {
-     "tag": "Investment",
-     "head": "JDA puts 114 plots up for e-auction; two housing schemes still awaited",
-     "teaser": "Plots for group housing, farmhouses and warehouses are on the block, and two big residential lotteries are expected next.",
-     "what": "The Jaipur Development Authority launched three e-auction schemes on 10 December: 47 group-housing plots at Nevta Khatwara, 29 farmhouse and resort plots at Rupa ki Nangal, and 38 warehousing plots at Chirota. Two residential plot schemes are still awaited: about 644 plots at Bhojpur off Ajmer Road (proposed reserve about ₹11,000 per sq m) and about 106 at Manpura Tilawala in Sanganer (about ₹15,500 per sq m). Final sizes, prices and dates have not yet been published.",
-     "act": "Watch the JDA website and the state's e-auction portal for bid dates and deposit amounts. Don't pay any agent for early access before an official notice is out.",
-     "src": [
-      "Lali Properties",
-      "https://laliproperties.com/jda-e-auction-new-schemes-jaipur-2026/"
+      "New in Jaipur",
+      "https://www.newinjaipur.com/jaipur/events"
      ]
     }
    ]
