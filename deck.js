@@ -358,20 +358,31 @@ hacks:[
 sources:[["Zheng Yi Sao","https://en.wikipedia.org/wiki/Zheng_Yi_Sao"],["World History Encyclopedia, Zheng Yi Sao","https://www.worldhistory.org/Zheng_Yi_Sao/"]]}
 };
 window.SHOTS = {
- "edition": "21 December 2026",
+ "edition": "22 December 2026",
  "rows": [
   {
    "name": "India",
    "items": [
     {
      "tag": "Your rights",
-     "head": "From 1 January, banks can't push products you didn't ask for",
-     "teaser": "RBI's new anti-mis-selling rules kick in with the new year, and a bank that breaks them must hand your money back.",
-     "what": "Reserve Bank of India rules taking effect on 1 January 2027 require banks and their sales agents to get your explicit consent before selling anything, with the default answer set to \"No\". Bundling a loan with a particular insurer's policy, dark patterns in apps and pushy marketing to people who haven't opted in are banned, and staff can't take incentives from third-party product makers. The rules cover the bank's own products and the insurance, mutual funds and other investments it sells. If a mis-selling complaint is upheld, the bank must refund the full amount paid and compensate you for losses.",
-     "act": "Check recent loan or account paperwork for add-ons like insurance you never chose. From January, refuse any bundle, keep screenshots of pre-ticked boxes, and complain to the bank and then the RBI Ombudsman if you were mis-sold.",
+     "head": "Selling your car to a dealer? You get 10 days to change your mind",
+     "teaser": "New road ministry rules from 1 January let owners take a vehicle back after handing it to a dealer.",
+     "what": "The Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, announced by the road transport ministry on 16 December, take effect on 1 January 2027. Once an owner files Form 29C to hand a vehicle to an authorised dealer, they have 10 days to reclaim it, and the dealer cannot pass it on in that time. Dealer-to-dealer moves must be logged on VAHAN through a new Form 29CA, and if no buyer takes ownership within six months, the vehicle passes to the dealer holding it.",
+     "act": "If you're selling an old car or bike through a dealer after New Year, keep the Form 29C acknowledgement and clear any challans, tax or insurance gaps first, since vehicles with dues can't be handed over.",
      "src": [
-      "Moneylife",
-      "https://www.moneylife.in/article/rbi-cracks-down-on-misselling-banks-barred-from-forced-bundling-dark-patterns-and-aggressive-sales-tactics/80785/129290.html"
+      "PIB, Ministry of Road Transport & Highways",
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2350384"
+     ]
+    },
+    {
+     "tag": "New rule",
+     "head": "Bank SMS alerts for small UPI payments are going away",
+     "teaser": "From 1 January, banks only have to text you for electronic transactions above ₹500.",
+     "what": "Under RBI's revised alert rules, SMS is mandatory only for electronic transactions over ₹500; below that, each bank sets its own policy but cannot charge for required alerts. HDFC Bank stops SMS for UPI payments of ₹500 or less from 1 January and ICICI Bank from 7 January, while email alerts continue for customers who have registered an address.",
+     "act": "Add or update your email address with your bank and turn on in-app notifications so small debits don't go unnoticed.",
+     "src": [
+      "Daily Jagran",
+      "https://www.thedailyjagran.com/india/news/new-rules-from-january-1-sim-binding-bank-alerts-credit-card-charges-and-vehicle-transfers-explained-10340180"
      ],
      "img": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/RBI-Tower.jpg",
@@ -380,42 +391,26 @@ window.SHOTS = {
      }
     },
     {
-     "tag": "Investment",
-     "head": "Krishna Buildspace IPO opens Tuesday at ₹129–136",
-     "teaser": "A ₹135-crore issue from an EPC construction firm, with 35% of the offer set aside for retail investors.",
-     "what": "Krishna Buildspace, an engineering-procurement-construction company that designs, plans and builds projects, opens its IPO on 22 December and closes it on 24 December. The price band is ₹129–136, valuing the company at about ₹1,081 crore at the top end. The issue is mostly new shares (up to 90 lakh) plus an offer for sale of up to 9 lakh, and the money raised goes to working capital and new machinery. Listing on the BSE and NSE is set for 30 December.",
-     "act": "If you're considering it, read the red herring prospectus and the order book before bidding through your broker or UPI/ASBA by Thursday. It opens the same days as Sagar Defence's issue, so decide where your money goes.",
+     "tag": "Deadline",
+     "head": "Nine days left to file a late or corrected tax return without a bigger fee",
+     "teaser": "31 December is the last date for belated returns for 2025-26 income.",
+     "what": "Belated income tax returns for assessment year 2026-27 must be in by 31 December 2026, with a late fee of ₹1,000 if income is up to ₹5 lakh and ₹5,000 above that. Revised returns can still be filed until 31 March 2027, but those filed after 31 December attract a new fee on the same slabs.",
+     "act": "If you missed the original deadline or spotted a mistake in your return, file or revise it on the income tax e-filing portal before New Year's Eve.",
      "src": [
-      "Free Press Journal",
-      "https://freepressjournal.in/business/krishna-buildspace-gears-up-for-stock-market-debut-135-crore-ipo-to-open-on-december-22"
+      "IBTimes India",
+      "https://www.ibtimes.co.in/5-major-changes-january-1-2027-bank-sms-alerts-sim-binding-new-itr-fees-more-909298"
      ]
     },
     {
      "tag": "Event",
-     "head": "Goa's year-end festival week: Arijit Singh and Karan Aujla headline HOME",
-     "teaser": "North Goa lines up open-air music from Christmas to New Year, with the big two-day HOME Festival at Vagator on 29–30 December.",
-     "what": "HOME Festival runs on 29 and 30 December at Vagator Hills from 2 pm to 10 pm, headlined by Arijit Singh and Karan Aujla; general passes are listed at ₹6,999 and VIP at ₹9,999. Anjunadeep Open Air plays Thalassa in Ashwem on New Year's Eve, from ₹2,800. Smaller events fill the week, including the HEYA! Christmas edition at Salud, Vagator, from 25 to 27 December at about ₹949.",
-     "act": "Book tickets and a room early, since North Goa fills up in the last week of December. Check the official ticketing app for final prices and entry rules before you travel.",
+     "head": "Techno festival among Mandawa's painted havelis over Christmas",
+     "teaser": "Structure runs for three days at a desert resort in Shekhawati, 25 to 27 December.",
+     "what": "The Structure Techno Music Festival is on from 25 to 27 December at The Desert Resort in Mandawa, Rajasthan, starting at 1 pm each day. Tickets start at ₹5,999 and are sold through Skillbox; the festival has no separate website.",
+     "act": "Make it a weekend trip: Mandawa is about four hours by road from Jaipur, and the town's frescoed havelis are worth a morning walk before the music starts.",
      "src": [
-      "Goa.me",
-      "https://www.goa.me/post/goa-music-festivals-december-2026"
+      "Time Out India",
+      "https://www.timeout.com/india/news/indias-best-art-music-and-culture-festivals-to-catch-before-2026-ends-091526"
      ]
-    },
-    {
-     "tag": "Travel",
-     "head": "New Jammu–Srinagar Vande Bharat: the timetable is out",
-     "teaser": "The third Vande Bharat on the Kashmir line started regular runs on 19 December, leaving Jammu at 10:30 am.",
-     "what": "Train 26407 departs Jammu Tawi at 10:30 am and reaches Srinagar at 3:10 pm; the return, 26408, leaves Srinagar at 4 pm and arrives in Jammu at 8:40 pm. It runs every day except Wednesday and stops at Udhampur and Shri Mata Vaishno Devi Katra. The 266.66 km trip takes 4 hours 40 minutes.",
-     "act": "Planning a Kashmir or Vaishno Devi trip over the holidays? Book on IRCTC now; the train is in demand and snow season is starting.",
-     "src": [
-      "Greater Kashmir",
-      "https://www.greaterkashmir.com/jammu-kashmir/northern-railway-issues-timetable-for-third-vande-bharat-express-between-jammu-and-srinagar-12918799"
-     ],
-     "img": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Srinagar_vande_Bharat.jpg/960px-Srinagar_vande_Bharat.jpg",
-      "by": "Sid Sharma5911, CC BY 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Srinagar_vande_Bharat.jpg"
-     }
     }
    ]
   },
@@ -423,47 +418,47 @@ window.SHOTS = {
    "name": "Jaipur",
    "items": [
     {
-     "tag": "Event",
-     "head": "Jairangam theatre festival takes over JKK from Thursday",
-     "teaser": "Four days of plays at Jawahar Kala Kendra, from Christmas Eve to Sunday.",
-     "what": "Jairangam, the Jaipur Theatre Festival, runs from Thursday 24 to Sunday 27 December at Jawahar Kala Kendra on JLN Marg. Shows are spread across the day, from late morning into the night. Listings show a ₹1,500 ticket; individual play prices and the full line-up are on the festival's booking pages.",
-     "act": "Pick a play or two from the schedule and book ahead; JKK's auditoriums are small and popular shows sell out.",
+     "tag": "This weekend",
+     "head": "The Christmas Flea comes to Jawahar Circle",
+     "teaser": "Three days of stalls, food and music at Entertainment Paradise, 25 to 27 December.",
+     "what": "The Christmas Flea, organised by Dahleez Exhibition, runs from Friday 25 to Sunday 27 December at E.P (Entertainment Paradise), Jawahar Circle, from 11 am to 10 pm. A single ₹200 pass covers all three days, with up to two entries a day; passes are non-refundable.",
+     "act": "Buy one pass and split your visits: shop on Christmas Day and come back in the evening later in the weekend for food and music.",
      "src": [
-      "New in Jaipur",
-      "https://www.newinjaipur.com/jaipur/events"
+      "The Christmas Flea",
+      "https://thechristmasflea.com/"
      ]
     },
     {
-     "tag": "Coming up",
-     "head": "Jaipur Jewellery Show opens tomorrow, entry free",
-     "teaser": "The December show at JECC, Sitapura, runs from Tuesday to Christmas Day.",
-     "what": "The Jaipur Jewellery Show is on from 22 to 25 December at the Jaipur Exhibition & Convention Centre in Sitapura, with coloured gemstones as this year's theme. Entry is listed as free for visitors as well as trade buyers, and Chief Minister Bhajan Lal Sharma is expected to open it.",
-     "act": "If you're shopping for a wedding or gifts, compare makers in one visit and insist on a lab certificate for any expensive stone.",
+     "tag": "New opening",
+     "head": "Marks & Spencer opens its third Jaipur store at Pacific Mall",
+     "teaser": "An 11,000 sq ft store on the mall's ground floor, with the winter collections in stock.",
+     "what": "M&S has opened an 11,112 sq ft store on the ground floor of Pacific Mall, Jaipur, its third in the city and 86th in India. It carries men's, women's and children's clothing, innerwear, accessories and beauty, including the Winter 2026 Autograph, Per Una and M&S Collection lines.",
+     "act": "Worth a look for winter wear and gifts ahead of the holiday week; check the store for opening-season offers before you buy elsewhere.",
      "src": [
-      "Jewel Bharat",
-      "https://jewelbharat.com/cm-bhajan-lal-sharma-unveils-jjs-2026-theme-poster/"
+      "FashionNetwork",
+      "https://ww.fashionnetwork.com/news/M-s-strengthens-north-india-presence-with-new-store-in-jaipur,1893882.html"
      ]
     },
     {
-     "tag": "Christmas",
-     "head": "The Winter Flea sets up at Birla Auditorium",
-     "teaser": "A three-day flea market of small brands, food and music from 24 to 26 December.",
-     "what": "The Winter Flea runs from Thursday 24 to Saturday 26 December at Birla Auditorium, opening at noon and going late into the evening. Entry is listed from ₹799.",
-     "act": "Go on the 24th for Christmas gifts from local makers, and check the organiser's page for the final line-up before you buy a pass.",
+     "tag": "Opens today",
+     "head": "Jaipur Jewellery Show opens its doors at JECC today",
+     "teaser": "Four days of gems and jewellery in Sitapura, from today to Christmas Day.",
+     "what": "The Jaipur Jewellery Show runs from 22 to 25 December at the Jaipur Exhibition & Convention Centre, Sitapura, with coloured gemstones as this year's theme. Organisers say more than 650 exhibitors are spread over 1,200 booths, and Chief Minister Bhajan Lal Sharma accepted the invitation to inaugurate it.",
+     "act": "Go on a weekday morning to avoid the Christmas crowd, and ask for a lab certificate before buying any expensive stone.",
      "src": [
-      "New in Jaipur",
-      "https://www.newinjaipur.com/jaipur/events"
+      "JewelBuzz",
+      "https://jewelbuzz.in/jaipur-jewellery-show-2026-to-bring-together-650-exhibitors-across-1200-booths/"
      ]
     },
     {
-     "tag": "Free entry",
-     "head": "Royal Food Expo opens at Mansarovar on Christmas Day",
-     "teaser": "A free food fair at VT Road Ground, running daily through the New Year week.",
-     "what": "The Royal Food Expo 2026 opens on Friday 25 December at VT Road Ground in Mansarovar and runs from 10 am to 7 pm daily. Entry is listed as free, and the listing shows it continuing into the first days of January.",
-     "act": "A cheap family outing over the holidays: go hungry, carry cash for stalls, and confirm the closing date with the organisers before a late-week visit.",
+     "tag": "Book now",
+     "head": "Shreya Ghoshal brings her India tour to JECC on 30 January",
+     "teaser": "Tickets for the Jaipur show are on general sale from ₹1,000.",
+     "what": "Shreya Ghoshal's Unstoppable India Tour stops at JECC, Jaipur, on Saturday 30 January 2027 at 6 pm, with gates opening at 4 pm. Tickets on District start at ₹1,000.",
+     "act": "Cheaper tiers go first for big concerts at JECC, so book early if you want a budget seat, and plan for traffic on the Sitapura road.",
      "src": [
-      "New in Jaipur",
-      "https://www.newinjaipur.com/jaipur/events"
+      "District",
+      "https://www.district.in/events/shreya-ghoshal-the-unstoppable-india-tour-jaipur-buy-tickets"
      ]
     }
    ]
