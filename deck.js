@@ -357,111 +357,58 @@ hacks:[
 {t:"Write the rules down",p:"Even a gang ran better with a written code. So will your team, your shop, your family budget."}],
 sources:[["Zheng Yi Sao","https://en.wikipedia.org/wiki/Zheng_Yi_Sao"],["World History Encyclopedia, Zheng Yi Sao","https://www.worldhistory.org/Zheng_Yi_Sao/"]]}
 };
-window.SHOTS = {
- "edition": "22 December 2026",
- "rows": [
-  {
-   "name": "India",
-   "items": [
-    {
-     "tag": "Your rights",
-     "head": "Selling your car to a dealer? You get 10 days to change your mind",
-     "teaser": "New road ministry rules from 1 January let owners take a vehicle back after handing it to a dealer.",
-     "what": "The Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, announced by the road transport ministry on 16 December, take effect on 1 January 2027. Once an owner files Form 29C to hand a vehicle to an authorised dealer, they have 10 days to reclaim it, and the dealer cannot pass it on in that time. Dealer-to-dealer moves must be logged on VAHAN through a new Form 29CA, and if no buyer takes ownership within six months, the vehicle passes to the dealer holding it.",
-     "act": "If you're selling an old car or bike through a dealer after New Year, keep the Form 29C acknowledgement and clear any challans, tax or insurance gaps first, since vehicles with dues can't be handed over.",
-     "src": [
-      "PIB, Ministry of Road Transport & Highways",
-      "https://pib.gov.in/PressReleasePage.aspx?PRID=2350384"
-     ]
-    },
-    {
-     "tag": "New rule",
-     "head": "Bank SMS alerts for small UPI payments are going away",
-     "teaser": "From 1 January, banks only have to text you for electronic transactions above ₹500.",
-     "what": "Under RBI's revised alert rules, SMS is mandatory only for electronic transactions over ₹500; below that, each bank sets its own policy but cannot charge for required alerts. HDFC Bank stops SMS for UPI payments of ₹500 or less from 1 January and ICICI Bank from 7 January, while email alerts continue for customers who have registered an address.",
-     "act": "Add or update your email address with your bank and turn on in-app notifications so small debits don't go unnoticed.",
-     "src": [
-      "Daily Jagran",
-      "https://www.thedailyjagran.com/india/news/new-rules-from-january-1-sim-binding-bank-alerts-credit-card-charges-and-vehicle-transfers-explained-10340180"
-     ],
-     "img": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/RBI-Tower.jpg",
-      "by": "CC BY-SA 3.0",
-      "link": "https://commons.wikimedia.org/wiki/File:RBI-Tower.jpg"
-     }
-    },
-    {
-     "tag": "Deadline",
-     "head": "Nine days left to file a late or corrected tax return without a bigger fee",
-     "teaser": "31 December is the last date for belated returns for 2025-26 income.",
-     "what": "Belated income tax returns for assessment year 2026-27 must be in by 31 December 2026, with a late fee of ₹1,000 if income is up to ₹5 lakh and ₹5,000 above that. Revised returns can still be filed until 31 March 2027, but those filed after 31 December attract a new fee on the same slabs.",
-     "act": "If you missed the original deadline or spotted a mistake in your return, file or revise it on the income tax e-filing portal before New Year's Eve.",
-     "src": [
-      "IBTimes India",
-      "https://www.ibtimes.co.in/5-major-changes-january-1-2027-bank-sms-alerts-sim-binding-new-itr-fees-more-909298"
-     ]
-    },
-    {
-     "tag": "Event",
-     "head": "Techno festival among Mandawa's painted havelis over Christmas",
-     "teaser": "Structure runs for three days at a desert resort in Shekhawati, 25 to 27 December.",
-     "what": "The Structure Techno Music Festival is on from 25 to 27 December at The Desert Resort in Mandawa, Rajasthan, starting at 1 pm each day. Tickets start at ₹5,999 and are sold through Skillbox; the festival has no separate website.",
-     "act": "Make it a weekend trip: Mandawa is about four hours by road from Jaipur, and the town's frescoed havelis are worth a morning walk before the music starts.",
-     "src": [
-      "Time Out India",
-      "https://www.timeout.com/india/news/indias-best-art-music-and-culture-festivals-to-catch-before-2026-ends-091526"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Jaipur",
-   "items": [
-    {
-     "tag": "This weekend",
-     "head": "The Christmas Flea comes to Jawahar Circle",
-     "teaser": "Three days of stalls, food and music at Entertainment Paradise, 25 to 27 December.",
-     "what": "The Christmas Flea, organised by Dahleez Exhibition, runs from Friday 25 to Sunday 27 December at E.P (Entertainment Paradise), Jawahar Circle, from 11 am to 10 pm. A single ₹200 pass covers all three days, with up to two entries a day; passes are non-refundable.",
-     "act": "Buy one pass and split your visits: shop on Christmas Day and come back in the evening later in the weekend for food and music.",
-     "src": [
-      "The Christmas Flea",
-      "https://thechristmasflea.com/"
-     ]
-    },
-    {
-     "tag": "New opening",
-     "head": "Marks & Spencer opens its third Jaipur store at Pacific Mall",
-     "teaser": "An 11,000 sq ft store on the mall's ground floor, with the winter collections in stock.",
-     "what": "M&S has opened an 11,112 sq ft store on the ground floor of Pacific Mall, Jaipur, its third in the city and 86th in India. It carries men's, women's and children's clothing, innerwear, accessories and beauty, including the Winter 2026 Autograph, Per Una and M&S Collection lines.",
-     "act": "Worth a look for winter wear and gifts ahead of the holiday week; check the store for opening-season offers before you buy elsewhere.",
-     "src": [
-      "FashionNetwork",
-      "https://ww.fashionnetwork.com/news/M-s-strengthens-north-india-presence-with-new-store-in-jaipur,1893882.html"
-     ]
-    },
-    {
-     "tag": "Opens today",
-     "head": "Jaipur Jewellery Show opens its doors at JECC today",
-     "teaser": "Four days of gems and jewellery in Sitapura, from today to Christmas Day.",
-     "what": "The Jaipur Jewellery Show runs from 22 to 25 December at the Jaipur Exhibition & Convention Centre, Sitapura, with coloured gemstones as this year's theme. Organisers say more than 650 exhibitors are spread over 1,200 booths, and Chief Minister Bhajan Lal Sharma accepted the invitation to inaugurate it.",
-     "act": "Go on a weekday morning to avoid the Christmas crowd, and ask for a lab certificate before buying any expensive stone.",
-     "src": [
-      "JewelBuzz",
-      "https://jewelbuzz.in/jaipur-jewellery-show-2026-to-bring-together-650-exhibitors-across-1200-booths/"
-     ]
-    },
-    {
-     "tag": "Book now",
-     "head": "Shreya Ghoshal brings her India tour to JECC on 30 January",
-     "teaser": "Tickets for the Jaipur show are on general sale from ₹1,000.",
-     "what": "Shreya Ghoshal's Unstoppable India Tour stops at JECC, Jaipur, on Saturday 30 January 2027 at 6 pm, with gates opening at 4 pm. Tickets on District start at ₹1,000.",
-     "act": "Cheaper tiers go first for big concerts at JECC, so book early if you want a budget seat, and plan for traffic on the Sitapura road.",
-     "src": [
-      "District",
-      "https://www.district.in/events/shreya-ghoshal-the-unstoppable-india-tour-jaipur-buy-tickets"
-     ]
-    }
-   ]
-  }
- ]
-};
+window.SHOTS = {edition:"23 December 2026", rows:[
+{name:"India", items:[
+{tag:"Your rights",
+ head:"Paid GST on an individual health policy? A consumer panel just ordered it refunded",
+ teaser:"A Himachal commission told an insurer to return wrongly charged tax with 9% interest.",
+ what:"In an order dated 1 December 2026, a district consumer commission in Himachal Pradesh held Oriental Insurance guilty of deficient service for charging 18% GST to two Palampur policyholders whose cover was sold as a group policy without proof they belonged to any group. Individual and family floater health policies have been GST-free since 22 September 2025. The insurer must refund ₹8,764 with 9% annual interest, pay ₹16,000 in compensation and costs, convert the policies to individual cover with no-claim bonuses intact, and comply within 45 days.",
+ act:"Check your latest health insurance renewal: if it is an individual or family floater and still shows GST, ask the insurer in writing why, and keep that reply if you plan to complain.",
+ src:["Outlook Money","https://www.outlookmoney.com/personal-finance/wrongly-charged-gst-on-health-insurance-consumer-commission-orders-insurer-to-refund-tax-with-interest"]},
+{tag:"Event",
+ head:"Hyderabad's presidential retreat opens its gardens for Udyan Utsav from 2 January",
+ teaser:"A nine-day flower and farming festival at Rashtrapati Nilayam, inaugurated this week.",
+ what:"President Droupadi Murmu inaugurated the third Udyan Utsav at Rashtrapati Nilayam in Secunderabad on 21 December. The festival, run with the agriculture department, opens to the public from 2 to 10 January 2027 with a flower show, exhibits on agriculture and horticulture, and stalls explaining government schemes.",
+ act:"If you're in or near Hyderabad over the New Year break, pencil in a garden visit; timings and entry details hadn't been published yet, so check Rashtrapati Nilayam's official site before you go.",
+ src:["Free Press Journal","https://www.freepressjournal.in/lifestyle/president-droupadi-murmu-inaugurates-udyan-utsav-2027-at-rashtrapati-nilayam-know-dates-and-other-details"]},
+{tag:"Festival",
+ head:"Cochin Carnival builds to its Pappanji night on New Year's Eve",
+ teaser:"Fort Kochi's 42nd street carnival runs to 1 January with parades, music and contests.",
+ what:"The 42nd Cochin Carnival is under way across Fort Kochi, with events at Parade Ground, Velli Ground, Vasco Da Gama Square and Santa Cruz Ground. Its high point is the burning of the Pappanji effigy on the night of 31 December, and a music and DJ show closes the festival on 1 January 2027.",
+ act:"Going on the 31st? Arrive early: roads may be barricaded from the afternoon and parking can change at short notice, so check updates with carnival organisers on +91 8075220364.",
+ src:["Onmanorama","https://www.onmanorama.com/travel/kerala/2026/12/07/cochin-carnival-2026-till-january-1-main-events-safety-precautions-and-more.html"]},
+{tag:"Travel",
+ head:"Face-scan boarding now covers 41 airports, with more to come in 2027",
+ teaser:"Digi Yatra crossed 125 million journeys this year and now accepts a driving licence as ID.",
+ what:"Digi Yatra said on 22 December that passenger journeys rose 62% in 2026 to over 125 million, with 29 million users. The service now runs at 41 domestic airports, 17 of them added this year including Navi Mumbai, Noida, Udaipur and Leh, and 23 more are planned for 2027. Since August, users can register with a driving licence through DigiLocker as well as Aadhaar.",
+ act:"Flying over the holidays? Set up the Digi Yatra app before you leave home to skip the paper ID check at the entry gate and security.",
+ src:["IANS via hi INDiA","https://hiindia.com/digi-yatra-passenger-journeys-rise-62-pc-to-cross-125-million-in-2026/"]}
+]},
+{name:"Jaipur", items:[
+{tag:"This weekend",
+ head:"Sambhar salt lake festival starts on Christmas Day",
+ teaser:"Five days of folk music, adventure sports and salt-pan tours, 25 to 29 December.",
+ what:"Rajasthan Tourism and the Jaipur district administration hold Sambhar Mahotsav 2026 from 25 to 29 December, opening with a procession at 9:30 am and an inauguration at Jhapok at 11 am on the 25th. Daily from 11 am to 5:30 pm there are kite displays, camel rides and paid parasailing, paragliding and ATV rides, plus salt-processing tours, bird watching and a salt-train ride in the afternoons. Evenings bring a lamp festival and laser show on the 26th, stargazing and singer Farhan Sabri on the 27th, and Kiran Bajwa on the 28th.",
+ act:"Sambhar is under 100 km from Jaipur, so it works as a day trip; go on the 26th or 27th for an evening show, and leave plastic and drones at home, as both are banned on site.",
+ src:["Patrika","https://www.patrika.com/jaipur-news/sambhar-festival-will-start-from-25-december-christmas-know-complete-schedule-21262262"]},
+{tag:"New rule",
+ head:"Rajasthan's social security pension goes up to ₹1,450 a month",
+ teaser:"The ₹100 increase applies from 1 January to around 92 lakh pensioners.",
+ what:"Chief Minister Bhajanlal Sharma announced on 21 December, at a state disability awards event at HCM-RIPA in Jaipur, that the state social security pension will rise from ₹1,350 to ₹1,450 a month from 1 January 2027. About 91.83 lakh people draw it. At the same event, ₹1,047 crore was transferred directly to 77.45 lakh pensioners and about ₹65 crore to 4.93 lakh Palanhar beneficiaries.",
+ act:"If you or a parent receive this pension, make sure the linked bank account and Jan Aadhaar details are current so the higher amount arrives from January.",
+ src:["Angel One","https://www.angelone.in/news/economy/rajasthan-raises-social-security-pension-by-100-to-1-450-from-january-2027"]},
+{tag:"Getting around",
+ head:"Walled City and Amer go one-way on holiday weekends until 5 January",
+ teaser:"Traffic police have a festive plan for the old city, with one-way roads on 25–27 Dec and 1–3 Jan.",
+ what:"Jaipur traffic police's Christmas and New Year plan runs from 22 December to 5 January 2027. On 25–27 December and 1–3 January, from 11 am to 8 pm, Badi Chaupar to Subhash Chowk and Sanganeri Gate to New Gate are one-way, and general traffic is kept off the approaches to City Palace and Jantar Mantar. Only QR-coded e-rickshaws may enter Amer and the Walled City, and tourist vehicles should park at Ram Niwas Bagh or Pariyon ke Bagh.",
+ act:"Heading to the bazaars or Amer on a holiday weekend? Take the metro to Badi Chaupar or park at Ram Niwas Bagh rather than driving in.",
+ src:["The Open Press","https://theopenpress.in/article/jaipur-traffic-plan-christmas-and-new-year-restrictions-begin-in-walled-city-and-amer"],
+ img:{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jaipur_03-2016_34_Jaipur_Metro.jpg/960px-Jaipur_03-2016_34_Jaipur_Metro.jpg", by:"A.Savin, FAL", link:"https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_34_Jaipur_Metro.jpg"}},
+{tag:"Book now",
+ head:"Shreya Ghoshal brings her India tour to JECC on 30 January",
+ teaser:"Tickets for the Jaipur show are on general sale from ₹1,000.",
+ what:"Shreya Ghoshal's Unstoppable India Tour stops at JECC, Jaipur, on Saturday 30 January 2027 at 6 pm, with gates opening at 4 pm. Tickets on District start at ₹1,000.",
+ act:"Cheaper tiers go first for big concerts at JECC, so book early if you want a budget seat, and plan for traffic on the Sitapura road.",
+ src:["District","https://www.district.in/events/shreya-ghoshal-the-unstoppable-india-tour-jaipur-buy-tickets"]}
+]}
+]};
